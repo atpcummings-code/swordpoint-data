@@ -14775,7 +14775,7 @@
               {
               "name": "Skirmishers",
                 "disables": "Throwing Spear",
-                "enableHidden": "Throwing Spear (Skirmishers)",
+                "enableHidden": ["Throwing Spear (Skirmishers)","Javelins"],
               "pointsModifier": -3,
 				"equipmentAdded": [],
                "equipmentRemoved": [],
