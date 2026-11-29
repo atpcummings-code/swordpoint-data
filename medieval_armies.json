@@ -14786,7 +14786,6 @@
             },
              {
               "name": "Throwing Spear (Skirmishers)",
-				 "enablesHidden": "Javelins",
                "hiddenUntilEnabled": "hidden",
               "pointsModifier": 1,
 				"equipmentAdded": ["Throwing Spear"],
