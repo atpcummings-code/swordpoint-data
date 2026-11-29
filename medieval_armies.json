@@ -13192,7 +13192,7 @@
           "optionalEquipment": [
             {
               "name": "Bow",
-              "enablesHidden": "Crossbow",
+              "enableHidden": "Crossbow",
               "pointsPerBase": 0,
               "targetProfile": "Defenders",
               "equipmentAdded": [
@@ -13663,7 +13663,7 @@
              {
               "name": "Skirmishers",
                "disables": "Shield",
-               "enablesHidden": "Shield (Skirmishers)",
+               "enableHidden": "Shield (Skirmishers)",
               "pointsModifier": -12,
 				"equipmentAdded": [],
                "equipmentRemoved": [],
@@ -14775,7 +14775,7 @@
               {
               "name": "Skirmishers",
                 "disables": "Throwing Spear",
-                "enablesHidden": "Throwing Spear (Skirmishers)",
+                "enableHidden": "Throwing Spear (Skirmishers)",
               "pointsModifier": -3,
 				"equipmentAdded": [],
                "equipmentRemoved": [],
