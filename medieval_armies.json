@@ -14840,7 +14840,7 @@
           "id": "mongol_conquest_and_empire_afghans_cf",
           "name": "Combined Formation Afghan Infantry/Afghan Archers",
           "description": "Afghan Infantry have spear and shield. Open order. May exchange spear for throwing spear (+2).  Afghan Archers have a bow. Open order. Archers form up to 50% of a Combined Formation with Afghan Infantry",
-    "category": "Commoners",      
+    "category": "Infantry",      
 	"type": "Infantry",
           "minBases": 3,
           "maxBases": 12,
