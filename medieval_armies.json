@@ -13574,7 +13574,7 @@
         {
           "id": "feudal_polish_freemen_archers",
           "name": "Freemen Archers",
-          "description": "Freemen Archers have a bow. Open ORder May be fielded as Skirmishers at a cost of six points per base.",
+          "description": "Freemen Archers have a bow. Open Order May be fielded as Skirmishers at a cost of six points per base.",
           "category": "Infantry",
           "type": "Infantry",
           "defence": 7,
