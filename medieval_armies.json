@@ -12503,7 +12503,7 @@
           "specialRules": ["Open Order"],
            "optionalEquipment": [
              {
-              "name": "Two-handed Weapon",
+              "name": "Bow",
               "pointsModifier": 0,
 				"equipmentAdded": ["Bow"],
                "equipmentRemoved": ["Two-handed Weapon"],
