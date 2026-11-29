@@ -14568,8 +14568,8 @@
               "pointsModifier": 1,
 				"equipmentAdded": ["Heavy Armour"],
                "equipmentRemoved": ["Light Armour"],
-              "rulesAdded": ["Close Order"],
-              "rulesRemoved": ["Open Order"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
               "defenceModifier": -1,
               "cohesionModifier": 0
             },
@@ -14618,8 +14618,8 @@
               "pointsModifier": 1,
 				"equipmentAdded": ["Heavy Armour"],
                "equipmentRemoved": ["Light Armour"],
-              "rulesAdded": ["Close Order"],
-              "rulesRemoved": ["Open Order"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
               "defenceModifier": -1,
               "cohesionModifier": 0
             },
