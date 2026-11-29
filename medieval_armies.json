@@ -14455,11 +14455,11 @@
       ]
     },
 	  
-"mongol_conquest_and_empire": {
-      "armyName": "Mongol Conquest and Empire 1525 - 1559 AD",
+"mongol_conquest_and_empire_conquest": {
+      "armyName": "Mongol Conquest and Empire (Conquest) 1525 - 1526 AD",
   "armyValidation": [ 
-{ "ids": ["mongol_conquest_and_empire_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["mongol_conquest_and_empire_turco_mongol_cavalry", "mongol_conquest_and_empire_elite_cavalry"], "ratio": 2, "countBy": "units" },
-	  { "ids": ["mongol_conquest_and_empire_zarbzan_cables"], "expression": "lessThan", "compareWith": ["mongol_conquest_and_empire_zarbzan"], "countBy": "units" } 
+{ "ids": ["mongol_conquest_and_empire_conquest_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["mongol_conquest_and_empire_conquest_turco_mongol_cavalry", "mongol_conquest_and_empire_conquest_elite_cavalry"], "ratio": 2, "countBy": "units" },
+	  { "ids": ["mongol_conquest_and_empire_conquest_zarbzan_cables"], "expression": "lessThan", "compareWith": ["mongol_conquest_and_empire_conquest_zarbzan"], "countBy": "units" } 
  ],
 	    "categories": [
         {
@@ -14494,7 +14494,7 @@
       ],
       "units": [
         {
-          "id": "mongol_conquest_and_empire_warlord",
+          "id": "mongol_conquest_and_empire_conquest_warlord",
           "name": "Warlord",
           "description": "Rides a horse. May have Stratagem (+50).",
           "category": "Commanders",
@@ -14520,7 +14520,7 @@
           ]
         },
         {
-          "id": "mongol_conquest_and_empire_amir",
+          "id": "mongol_conquest_and_empire_conquest_amir",
           "name": "Amir",
           "description": "Rides a horse.",
           "category": "Commanders",
@@ -14535,7 +14535,7 @@
         },
         
 		  {
-          "id": "mongol_conquest_and_empire_elite_cavalry",
+          "id": "mongol_conquest_and_empire_conquest_elite_cavalry",
           "name": "Elite Cavalry",
           "description": "Elite (Heavy) Cavalry have light armour, spear, shield and bow. May have heavy armour (+1), or barding (+1). Superior Fighters. Superior Shooters. Shock Cavalry. May be Drilled +3). Every second Cavalry unit may be Elite.",
           "category": "Cavalry",
@@ -14544,7 +14544,7 @@
           "cohesion": 8,
           "pointsPerBase": 29,
           "minCountAllowed": 1,
-            "requires": {"unitId": "mongol_conquest_and_empire_turco_mongol_cavalry","count": 1,"name": "Turco-mongol Cavalry"}, 
+            "requires": {"unitId": "mongol_conquest_and_empire_conquest_turco_mongol_cavalry","count": 1,"name": "Turco-mongol Cavalry"}, 
           "minBases": 3,
           "maxBases": 8,
           "baseEquipment": ["Light Armour", "Spear","Shield","Bow"],
@@ -14586,7 +14586,7 @@
            ]
         },
         {
-          "id": "mongol_conquest_and_empire_turco_mongol_cavalry",
+          "id": "mongol_conquest_and_empire_conquest_turco_mongol_cavalry",
           "name": "Turco-Mongol Cavalry",
           "description": "Turco-Mongol (Heavy) Cavalry have light armour, spear, shield and bow. May have heavy armour (+1), or barding (+1). If they do not have barding, they may have Evade (+2). Superior Fighters. Superior Shooters. Shock Cavalry. May be Drilled +3).",
           "category": "Cavalry",
@@ -14636,7 +14636,7 @@
            ]
         },
         {
-          "id": "mongol_conquest_and_empire_turco_mongol_horse_archers",
+          "id": "mongol_conquest_and_empire_conquest_turco_mongol_horse_archers",
           "name": "Turco-Mongol Horse Archers",
           "description": "Turco-Mongol Horse Archers have shield and bow. Nomad cavalry. May be fielded as Skirmishes. There may be a maximum of two horse archer units for every Heavy Cavalry unit fielded.",
           "category": "Cavalry",
@@ -14685,7 +14685,7 @@
            ]
         },
         {
-          "id": "mongol_conquest_and_empire_dismounted_elites",
+          "id": "mongol_conquest_and_empire_conquest_dismounted_elites",
           "name": "Dismounted Elites",
           "description": "Dismounted Elites have light armour, bow and shield. Superior Fighters. Superior Shooters. Riding Horses. May have heavy armour (+2). May be fielded in Open Order costing 24 points per base",
           "category": "Infantry",
@@ -14721,7 +14721,7 @@
            ]
         },
         {
-          "id": "mongol_conquest_and_empire_dismounted_cavalry",
+          "id": "mongol_conquest_and_empire_conquest_dismounted_cavalry",
           "name": "Dismounted Cavalry",
           "description": "Dismounted Cavalry have light armour, bow and shield. Riding Horses. May be fielded in Open Order costing 15 points per base",
           "category": "Infantry",
@@ -14749,7 +14749,7 @@
         },
         
         {
-          "id": "mongol_conquest_and_empire_afghan_infantry",
+          "id": "mongol_conquest_and_empire_conquest_afghan_infantry",
           "name": "Afghan Infantry",
           "description": "Afghan Infantry have spear and shield. Open order. May exchange spear for throwing spear (+2). May be fielded as Skirmishers at a cost of six points per base (seven with throwing spear) and then may have javelins (+1).",
           "category": "Infantry",
@@ -14809,7 +14809,7 @@
            ]
         },
         {
-          "id": "mongol_conquest_and_empire_afghan_archers",
+          "id": "mongol_conquest_and_empire_conquest_afghan_archers",
           "name": "Afghan Archers",
           "description": "Afghan Archers have a bow. Open order.  May be fielded as Skirmishers at a cost of six points per base.",
           "category": "Infantry",
@@ -14837,7 +14837,7 @@
         },
         
 {
-          "id": "mongol_conquest_and_empire_afghans_cf",
+          "id": "mongol_conquest_and_empire_conquest_afghans_cf",
           "name": "Combined Formation Afghan Infantry/Afghan Archers",
           "description": "Afghan Infantry have spear and shield. Open order. May exchange spear for throwing spear (+2).  Afghan Archers have a bow. Open order. Archers form up to 50% of a Combined Formation with Afghan Infantry",
     "category": "Infantry",      
@@ -14916,7 +14916,7 @@
         },
 
         {
-          "id": "mongol_conquest_and_empire_bunduqchis",
+          "id": "mongol_conquest_and_empire_conquest_bunduqchis",
           "name": "Bunduqchis",
           "description": "Bunduqchis have a handgun. May be fielded as Skirmishers at a cost of seven points per base.",
           "category": "Infantry",
@@ -14946,9 +14946,9 @@
        
         {
         
-          "id": "mongol_conquest_and_empire_zarbzan",
+          "id": "mongol_conquest_and_empire_conquest_zarbzan",
           "name": "Zarbzan",
-          "description": "A Zarbzan is a ligt gun mounted on a cart It may be pushed along by its crew with a move of 3\" but may not fire in a turn in which it moved.",
+          "description": "A Zarbzan is a ligt gun mounted on a cart It may be pushed along by its crew with a move of 160mm but may not fire in a turn in which it moved.",
           "category": "Artillery",           
           "type": "Artillery",
           "minBases": 1,
@@ -14973,7 +14973,7 @@
     },
         {
         
-          "id": "mongol_conquest_and_empire_zarbzan_cables",
+          "id": "mongol_conquest_and_empire_conquest_zarbzan_cables",
           "name": "Zarbzan Cables",
           "description": "Zarbzan positioned up to 6\" apartmay be joined together by cables at a cost of 15 points per link. The cables have teh effect of Stakes while troops are formed immedeiately behind them., and at other times act as Obstacles.",
           "category": "Artillery",           
@@ -15398,6 +15398,634 @@
                 "D": 3,
                 "C": 7
               },
+              "pointsPerBase": 0
+            },
+            {
+              "name": "Mahout",
+              "stats": {
+                "D": 5,
+                "C": 7
+              },
+              "pointsPerBase": 0
+            }
+          ]
+        }
+      ]
+    },
+	  "mongol_conquest_and_empire_empire": {
+      "armyName": "Mongol Empire and Conquest (Empire) 1527 - 1559 AD",
+  "armyValidation": [ 
+{ "ids": ["mongol_conquest_and_empire_empire_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["mongol_conquest_and_empire_empire_turco_mongol_cavalry", "mongol_conquest_and_empire_empire_elite_cavalry"], "ratio": 2, "countBy": "units" },
+	  { "ids": ["mongol_conquest_and_empire_empire_zarbzan_cables"], "expression": "lessThan", "compareWith": ["mongol_conquest_and_empire_empire_zarbzan"], "countBy": "units" } 
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry",
+          "constraintType": "percentage",
+          "min": 25,
+          "max": 66
+        },
+        {
+          "id": "Infantry",
+          "name": "Infantry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 20,
+          "max": 50
+        },
+          {
+          "id": "Elephants",
+          "name": "Elephants",
+          "constraintType": "pointsRatio",
+          "pointsThreshold": 250,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        }
+          {
+          "id": "Artillery",
+          "name": "Artillery",
+          "constraintType": "percentage",
+          "min": 5,
+          "max": 15
+        }
+      ],
+      "units": [
+        {
+          "id": "mongol_conquest_and_empire_empire_warlord",
+          "name": "Warlord",
+          "description": "Rides a horse. May have Stratagem (+50).",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": [
+            {
+              "name": "Stratagem",
+              "pointsModifier": 50,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stratagem"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ]
+        },
+        {
+          "id": "mongol_conquest_and_empire_empire_amir",
+          "name": "Amir",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        
+		  {
+          "id": "mongol_conquest_and_empire_empire_elite_cavalry",
+          "name": "Elite Cavalry",
+          "description": "Elite (Heavy) Cavalry have light armour, spear, shield and bow. May have heavy armour (+1), or barding (+1). Superior Fighters. Superior Shooters. Shock Cavalry. May be Drilled +3). Every second Cavalry unit may be Elite. Used to Elephants (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 29,
+          "minCountAllowed": 1,
+            "requires": {"unitId": "mongol_conquest_and_empire_empire_turco_mongol_cavalry","count": 1,"name": "Turco-mongol Cavalry"}, 
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour", "Spear","Shield","Bow"],
+          "specialRules": ["Open Order","Superior Fighters","Superior Shooters","Shock Cavalry"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Barding",
+               "disables": "Heavy Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+               "disables": "Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Drilled",
+              "pointsModifier": 3,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Drilled"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Used to Elephants",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Used to Elephants"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "mongol_conquest_and_empire_empire_turco_mongol_cavalry",
+          "name": "Turco-Mongol Cavalry",
+          "description": "Turco-Mongol (Heavy) Cavalry have light armour, spear, shield and bow. May have heavy armour (+1), or barding (+1). If they do not have barding, they may have Evade (+2). Superior Fighters. Superior Shooters. Shock Cavalry. May be Drilled +3). Used to Elephants (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minCountAllowed": 1,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour", "Spear","Shield","Bow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Barding",
+               "disables": ["Heavy Armour","Evade"],
+              "pointsModifier": 1,
+				"equipmentAdded": ["Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+               "disables": "Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Evade",
+              "pointsModifier": 2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Evade"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Used to Elephants",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Used to Elephants"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "mongol_conquest_and_empire_empire_turco_mongol_horse_archers",
+          "name": "Turco-Mongol Horse Archers",
+          "description": "Turco-Mongol Horse Archers have shield and bow. Nomad cavalry. May be fielded as Skirmishes. There may be a maximum of two horse archer units for every Heavy Cavalry unit fielded. Used to Elephants (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 20,
+          "minCountAllowed": 1,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield","Bow"],
+          "specialRules": ["Open Order","Nomad Cavalry"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Skirmishers",
+              "pointsModifier": 0,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+               "disables": "Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Evade",
+              "pointsModifier": 2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Evade"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Used to Elephants",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Used to Elephants"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "mongol_conquest_and_empire_empire_dismounted_elites",
+          "name": "Dismounted Elites",
+          "description": "Dismounted Elites have light armour, bow and shield. Superior Fighters. Superior Shooters. Riding Horses. May have heavy armour (+2). May be fielded in Open Order costing 24 points per base",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 8,
+          "pointsPerBase": 31,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow","Shield","Light Armour"],
+          "specialRules": ["Close Order","Superior Fighters","Superior Shooters","Riding Horses"],
+           "optionalEquipment": [
+             {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Open Order",
+              "pointsModifier": -7,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Open Order"],
+              "rulesRemoved": ["Close Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "mongol_conquest_and_empire_empire_dismounted_cavalry",
+          "name": "Dismounted Cavalry",
+          "description": "Dismounted Cavalry have light armour, bow and shield. Riding Horses. May be fielded in Open Order costing 15 points per base",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow","Shield","Light Armour"],
+          "specialRules": ["Close Order","Riding Horses"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Open Order",
+              "pointsModifier": -4,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Open Order"],
+              "rulesRemoved": ["Close Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+        {
+          "id": "mongol_conquest_and_empire_empire_afghan_infantry",
+          "name": "Afghan Infantry",
+          "description": "Afghan Infantry have spear and shield. Open order. May exchange spear for throwing spear (+2). May be fielded as Skirmishers at a cost of six points per base (seven with throwing spear) and then may have javelins (+1).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 9,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Throwing Spear",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Skirmishers",
+                "disables": "Throwing Spear",
+                "enableHidden": ["Throwing Spear (Skirmishers)","Javelins"],
+              "pointsModifier": -3,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Throwing Spear (Skirmishers)",
+               "hiddenUntilEnabled": "hidden",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Javelins",
+               "hiddenUntilEnabled": "hidden",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Javelins"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "mongol_conquest_and_empire_empire_afghan_archers",
+          "name": "Afghan Archers",
+          "description": "Afghan Archers have a bow. Open order.  May be fielded as Skirmishers at a cost of six points per base.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 9,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             
+              {
+              "name": "Skirmishers",
+              "pointsModifier": -3,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+{
+          "id": "mongol_conquest_and_empire_empire_afghans_cf",
+          "name": "Combined Formation Afghan Infantry/Afghan Archers",
+          "description": "Afghan Infantry have spear and shield. Open order. May exchange spear for throwing spear (+2).  Afghan Archers have a bow. Open order. Archers form up to 50% of a Combined Formation with Afghan Infantry",
+    "category": "Infantry",      
+	"type": "Infantry",
+          "minBases": 3,
+          "maxBases": 12,
+	"excludesUnits": ["medieval_scandinavia_early_spearmen_mo"],
+	  "combinedFormation": 
+		[
+{ "label": "25%", "disableSubProfiles": ["Afghan Archers","Afghan Infantry/Afghan Archers (Front Row)"]},		
+{ "label": "50%", "disableSubProfiles": ["Afghan Infantry/Afghan Archers (Front Row)","Afghan Infantry/Afghan Archers (Rear Row)" ]}
+		],
+          "subProfiles": [
+             {
+              "name": "Afghan Infantry/Afghan Archers (Front Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 6,
+              "cohesion": 6,
+	          "pointsPerBase": 9,
+              "minBases": 3,
+	"maxBases": 6,
+          "baseEquipment": ["Spear","Shield","Bow"],
+          "specialRules": ["Open Order"]
+            },
+			  {
+              "name": "Afghan Infantry",
+		"onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+            	"defence": 6,
+          	"cohesion": 6,
+          	"pointsPerBase": 9,
+              "minBases": 3,
+              "maxBases": 6,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Open Order"]
+            },
+            {
+              "name": "Afghan Archers",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "minBases": 1,
+		"maxBases": 6,
+              "defence": 7,
+              "cohesion": 6,
+              "pointsPerBase": 9,
+		      "compareWithSubProfile": { "name": "Afghan Infantry", "expression": "lessThanOrEqual", "ratio": 1 },
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"]
+            },
+
+			  {
+              "name": "Afghan Infantry/Afghan Archers (Rear Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+			  "compareWithSubProfile": { "name": "Afghan Infantry", "expression": "lessThanOrEqual", "ratio": 1 },
+              "defence": 6,
+              "cohesion": 6,
+	          "pointsPerBase": 9,
+              "minBases": 1,
+    	"maxBases": 6,
+          "baseEquipment": ["Spear","Shield","Bow"],
+          "specialRules": ["Open Order"]
+            }
+
+            ],
+	"optionalEquipment": [
+{
+              "name": "Throwing Spear",
+		"targetProfile": ["Afghan Infantry/Afghan Archers (Rear Row)","Afghan Infantry","Afghan Infantry/Afghan Archers (Front Row)"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+]
+        },
+
+        {
+          "id": "mongol_conquest_and_empire_empire_bunduqchis",
+          "name": "Bunduqchis",
+          "description": "Bunduqchis have a handgun. May be fielded as Skirmishers at a cost of seven points per base.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Handgun"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             
+              {
+              "name": "Skirmishers",
+              "pointsModifier": -7,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Close Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+       
+        {
+        
+          "id": "mongol_conquest_and_empire_empire_zarbzan",
+          "name": "Zarbzan",
+          "description": "A Zarbzan is a ligt gun mounted on a cart It may be pushed along by its crew with a move of 160mm but may not fire in a turn in which it moved.",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [],
+          "subProfiles": [
+            {
+              "name": "Cannon",
+              "stats": {},
+              "pointsPerBase": 25,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 7
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    },
+        {
+        
+          "id": "mongol_conquest_and_empire_empire_zarbzan_cables",
+          "name": "Zarbzan Cables",
+          "description": "Zarbzan positioned up to 160mm apartmay be joined together by cables at a cost of 15 points per link. The cables have teh effect of Stakes while troops are formed immedeiately behind them., and at other times act as Obstacles.",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "defence": "-",
+          "cohesion": "-",
+          "pointsPerBase": 15,
+          "minBases": 1,
+          "maxBases": 1,
+          "baseEquipment": [],
+          "specialRules": ["Zarbzan Cables"],
+           "optionalEquipment":[]
+         }
+   
+
+        {
+          "id": "mongol_conquest_and_empire_empire_elephant",
+          "name": "Elephant",
+          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free).They fight from a howdah. The crew ride on the elpehants back",
+          "category": "Elephants",
+          "type": "Elephants",
+          "minCountAllowed": 1,
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "Bow",
+              "disables": "Javelins",
+              "applyToAllUnits": true,
+              "pointsModifier": 0,
+              "targetProfile": "Crewmen",
+              "equipmentAdded": ["Bow"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Elephant",
+              "stats": {
+                "D": 3,
+                "C": 4
+              },
+              "pointsPerBase": 60,
+              "specialRules": [
+                "Terror"
+              ]
+            },
+            {
+              "name": "Crewmen",
+              "stats": {
+                "D": 4,
+                "C": 7
+              },
+              "baseEquipment": ["Javelins"],
               "pointsPerBase": 0
             },
             {
