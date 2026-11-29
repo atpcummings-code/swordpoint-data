@@ -14458,7 +14458,8 @@
 "mongol_conquest_and_empire": {
       "armyName": "Mongol Conquest and Empire 1525 - 1559 AD",
   "armyValidation": [ 
-{ "ids": ["mongol_conquest_and_empire_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["mongol_conquest_and_empire_turco_mongol_cavalry", "mongol_conquest_and_empire_elite_cavalry"], "ratio": 2, "countBy": "units" } 
+{ "ids": ["mongol_conquest_and_empire_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["mongol_conquest_and_empire_turco_mongol_cavalry", "mongol_conquest_and_empire_elite_cavalry"], "ratio": 2, "countBy": "units" },
+	  { "ids": ["mongol_conquest_and_empire_zarbzan_cables"], "expression": "lessThan", "compareWith": ["mongol_conquest_and_empire_zarbzan"], "countBy": "units" } 
  ],
 	    "categories": [
         {
