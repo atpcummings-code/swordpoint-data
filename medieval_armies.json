@@ -15990,7 +15990,6 @@
           "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free).They fight from a howdah. The crew ride on the elpehants back",
           "category": "Elephants",
           "type": "Elephants",
-          "minCountAllowed": 1,
           "minBases": 1,
           "maxBases": 1,
           "optionalEquipment": [
