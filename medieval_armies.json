@@ -15448,7 +15448,7 @@
           "pointsThreshold": 250,
           "countPerThreshold": 1,
           "rounding": "up"
-        }
+        },
           {
           "id": "Artillery",
           "name": "Artillery",
