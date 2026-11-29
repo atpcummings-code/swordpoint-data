@@ -12819,7 +12819,7 @@
         {
           "id": "medieval_russian_post_mongol_knajz",
           "name": "Knajz",
-          "description": "May ride a horse/",
+          "description": "May ride a horse.",
           "category": "Commanders",
           "type": "General",
           "maxCountAllowed": 1,
@@ -13432,7 +13432,7 @@
         {
           "id": "feudal_polish_general",
           "name": "General",
-          "description": "Rides a horse/",
+          "description": "Rides a horse.",
           "category": "Commanders",
           "type": "General",
           "maxCountAllowed": 1,
