@@ -13540,7 +13540,7 @@
           "pointsPerBase": 16,
           "minBases": 3,
           "maxBases": 12,
-          "baseEquipment": ["Spear","Shield","Ligt Armour"],
+          "baseEquipment": ["Spear","Shield","Light Armour"],
           "specialRules": ["Close Order"],
            "optionalEquipment": []
         },
