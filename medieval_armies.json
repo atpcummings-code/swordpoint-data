@@ -13740,6 +13740,720 @@
       ]
     },
 
+"later_polish": {
+      "armyName": "Later Polish 1360 - 1500 AD",
+  "armyValidation": [ 
+{ "ids": ["later_polish_cuman_cavalry"], "expression": "lessThanOrEqual", "compareWith": ["later_polish_lithuanian_cavalry"], "countBy": "bases" } 
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry",
+          "constraintType": "percentage",
+          "min": 50,
+          "max": 100
+        },
+        {
+          "id": "Infantry",
+          "name": "Infantry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 33
+        },
+        {
+          "id": "Mercenaries",
+          "name": "Mercenaries",
+         "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25
+        },
+          {
+          "id": "WarWagons",
+          "name": "War Wagons",
+          "constraintType": "pointsRatio",
+          "pointsThreshold": 300,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        },
+          {
+          "id": "Artillery",
+          "name": "Artillery",
+          "constraintType": "pointsRatio",
+          "pointsThreshold": 1000,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        },
+          {
+          "id": "Allies",
+          "name": "Allies",
+         "description": "The army may take allies from the Later Medieval Hungarian list",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25,
+          "alliedArmyKeys": [{ "key": "later_medieval_hungarian"}
+],
+          "maxAlliedArmiesAllowed": 1
+        }
+
+
+            
+        
+      ],
+      "units": [
+        {
+          "id": "later_polish_general",
+          "name": "General",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "later_polish_captain",
+          "name": "Captain",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        
+		  {
+          "id": "later_polish_rycerz",
+          "name": "Rycerz",
+          "description": "Rycerz have heavy armour, shield and lance. Superior Fighters. Shock Cavalry. May have cloth barding (+1). ",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 8,
+          "pointsPerBase": 28,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Heavy Armour", "Lance","Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "later_polish_strzeky",
+          "name": "Strzeky",
+          "description": "Strzeky have spear, light armour and shield. They may exchange spear and shield for light crossbow (-1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 18,
+          "minCountAllowed": 2,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour", "Spear","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Light Crossbow",
+              "pointsModifier": -1,
+				"equipmentAdded": ["Light Crossbow"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "later_polish_rycerz_strzeky_cf",
+          "name": "Combined Formation Rycerz/Strzeky",
+          "description": "Rycerz have heavy armour, shield and lance. Superior Fighters. Shock Cavalry. May have cloth barding (+1). Strzeky have spear, light armour and shield. They may exchange spear and shield for light crossbow (-1). Strzeky form up to 50% of a Combined Formation with Rycerz. If armed with ligt crossbow, the front row of crossbowmen bases may shoot over any front rank(s) at full effect.",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "minBases": 3,
+          "maxBases": 8,
+          "subProfiles": [
+            {
+              "name": "Rycerz",
+              "defence": 3,
+              "cohesion": 8,
+              "pointsPerBase": 28,
+              "minBases": 3,
+              "maxBases": 7,
+              "baseEquipment": ["Heavy Armour","Lance","Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"]
+            },
+            {
+              "name": "Strzeky",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 7,
+              "pointsPerBase": 18,
+              "minBases": 1,
+              "maxBases": 4,
+              "maxPercentage": 50,
+              "baseEquipment": ["Light Armour","Spear","Shield"],
+          "specialRules": ["Open Order"]
+            }
+            
+            ],
+"optionalEquipment": [
+           {
+              "name": "Cloth Barding",
+		"targetProfile": "Rycerz",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },       
+{
+              "name": "Light Crossbow",
+		"targetProfile": "Strzeky",
+              "pointsModifier": -1,
+		"equipmentAdded": ["Light Crossbow"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+
+     ]
+            }, 
+
+
+        {
+          "id": "later_polish_retainers",
+          "name": "Retainers",
+          "description": "Retainers have spear, light armour and shield. May exchange shield for large shield (+2). May exchange spear for halberd (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield","Light Armour"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Large Shield",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Large Shield"],
+               "equipmentRemoved": ["Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Halberd",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+        {
+          "id": "later_polish_freemen",
+          "name": "Freemen",
+          "description": "Freemen have spear and shield. May exchange shield for large shield (+2). May exchanged spear and shield  for double-handed weapon (free). They may have light armour (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Double-handed Weapon",
+               "disables": "Large Shield",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Double-handed Weapon"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Large Shield",
+                "disables": "Double-handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Large Shield"],
+               "equipmentRemoved": ["Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "later_polish_retainers_freemen_cf",
+          "name": "Combined Formation Retainers/Freemen Retainers",
+          "description": "Retainers have spear, light armour and shield. May exchange shield for large shield (+2). May exchange spear for halberd (+2). Freemen have spear and shield. May exchange shield for large shield (+2). May exchanged spear and shield  for double-handed weapon (free). They may have light armour (+2). Freemen form up to 50% of a Combined Formation with Retainers. Freemen armed with crossbow ma shoot over the front ranks of spearmen at full effect.",
+    "category": "Commoners",      
+	"type": "Infantry",
+          "minBases": 3,
+          "maxBases": 12,
+	"excludesUnits": ["medieval_scandinavia_early_spearmen_mo"],
+	  "combinedFormation": 
+		[
+{ "label": "25%", "disableSubProfiles": ["Freemen","Retainers/Freemen (Front Row)"]},		
+{ "label": "50%", "disableSubProfiles": ["Retainers/Freemen (Front Row)","Retainers/Freemen (Rear Row)" ]}
+		],
+          "subProfiles": [
+             {
+              "name": "Retainers/Freemen (Front Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 5,
+              "cohesion": 7,
+	          "pointsPerBase": 16,
+              "minBases": 3,
+	"maxBases": 6,
+          "baseEquipment": ["Spear","Shield","Light Armour"],
+          "specialRules": ["Close Order"]
+            },
+			  {
+              "name": "Retainers",
+		"onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+            	"defence": 5,
+          	"cohesion": 7,
+          	"pointsPerBase": 16,
+              "minBases": 3,
+              "maxBases": 6,
+          "baseEquipment": ["Spear","Shield","Light Armour"],
+          "specialRules": ["Close Order"]
+            },
+            {
+              "name": "Freemen",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "minBases": 1,
+		"maxBases": 6,
+              "defence": 6,
+              "cohesion": 6,
+              "pointsPerBase": 12,
+		      "compareWithSubProfile": { "name": "Retainers", "expression": "lessThanOrEqual", "ratio": 1 },
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Close Order"]
+            },
+
+			  {
+              "name": "Retainers/Freemen (Rear Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+			  "compareWithSubProfile": { "name": "Retainers", "expression": "lessThanOrEqual", "ratio": 1 },
+              "defence": 5,
+              "cohesion": 7,
+	          "pointsPerBase": 16,
+              "minBases": 1,
+    	"maxBases": 6,
+          "baseEquipment": ["Spear","Shield","Light Armour"],
+          "specialRules": ["Close Order"]
+            }
+
+            ],
+	"optionalEquipment": [
+{
+              "name": "Large Shield",
+		"targetProfile": ["Retainers/Freemen (Front Row)","Retainers","Retainers/Freemen (Rear Row)"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Large Shield"],
+               "equipmentRemoved": ["Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Halberd",
+		"targetProfile": ["Retainers/Freemen (Front Row)","Retainers","Retainers/Freemen (Rear Row)"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+{
+              "name": "Double-handed Weapon",
+		"targetProfile":["Freemen"],
+               "disables": "Large Shield",
+              "pointsModifier": 0,
+		"equipmentAdded": ["Double-handed Weapon"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Large Shield",
+		"targetProfile":["Freemen"],
+                "disables": "Double-handed Weapon",
+              "pointsModifier": 2,
+		"equipmentAdded": ["Large Shield"],
+               "equipmentRemoved": ["Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light Armour",
+		"targetProfile":["Freemen"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+{
+              "name": "Crossbow (Freemen)",
+		"targetProfile":["Freemen"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+{
+              "name": "Crossbow (Retainers Front & Rear Rows)",
+		"targetProfile":["Retainers/Freemen (Front Row)","Retainers/Freemen (Rear Row)"],
+              "pointsModifier": 0,
+		"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+]
+        },
+        {
+          "id": "later_polish_freemen_archers",
+          "name": "Freemen Archers",
+          "description": "Freemen Archers have a bow. Open Order May be fielded as Skirmishers at a cost of six points per base.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 9,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Skirmishers",
+              "pointsModifier": -3,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+      
+{
+          "id": "later_polish_skirmishers",
+          "name": "Skirmishers",
+          "description": "Skirmishers have either bow or sling. Skirmishers May exchange bow or sling for handgun (+1). Inferior Fighters.",
+          "category": "WarWagon",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 5,
+          "pointsPerBase": 4,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": [],
+          "specialRules": ["Skirmishers","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Bow",
+               "disables": "Sling",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Sling",
+               "disables": "Bow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Sling"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Handgun",
+               "disables": ["Bow","Sling"],
+              "pointsModifier": 1,
+				"equipmentAdded": ["Handgun"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "later_polish_wagons",
+          "name": "Wagons",
+          "description": "One War Wagon with a single base of defenders equipped with Crossbow and Halberd. May exchange Crossbow for Handgun (free).",
+          "category": "WarWagons",
+          "type": "Wagons",
+          "minBases": 0,
+          "maxBases": 1,
+          "subProfiles": [
+            {
+              "name": "Wagons",
+              "stats": {},
+              "pointsPerBase": 40,
+              "specialRules": [
+                "War Wagon"
+              ]
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 4,
+                "C": 7
+              },
+              "pointsPerBase": 0,
+              "baseEquipment": [
+                
+              ],
+              "specialRules": []
+            }
+          ],
+          "optionalEquipment": [
+{
+              "name": "Handgun",
+               "targetProfile": "Crew",
+              "pointsModifier": 0,
+		"equipmentAdded": ["Handgun"],
+	"equipmentRemoved": ["Crossbow"]
+               
+            }
+]
+            },
+        {
+        
+          "id": "later_polish_cannon",
+          "name": "Cannon",
+          "description": "One cannon and three crew. Up to three additional crew may be purchased (+5 each).",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "1 Extra Crew",
+              "disables": [
+                "2 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 5,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "1 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "2 Extra Crew",
+              "disables": [
+                "1 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "2 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+			  {
+              "name": "3 Extra Crew",
+              "disables": [
+                "1 Extra Crew","2 Extra Crew"
+              ],
+              "pointsModifier": 15,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "3 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Cannon",
+              "stats": {},
+              "pointsPerBase": 40,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 8
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    },
+        {
+          "id": "later_polish_lithuanian_cavalry",
+          "name": "Lithuanian Cavalry",
+          "description": "Lithuanian Cavalry have spear and javelins. Evade. May have shield (+1). May be fielded as Skirmishers at a cost of 17 points per base.",
+          "category": "Mercenaries",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Spear","Javelins"],
+          "specialRules": ["Open Order","Evade"],
+           "optionalEquipment": [
+             {
+              "name": "Shield",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Skirmishers",
+              "pointsModifier": -2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "later_polish_cuman_cavalry",
+          "name": "Cuman Cavalry",
+          "description": "Cuman Cavalry have a bow. Inferior Fighters. Skirmishers. Nomad Cavalry. May have shield (+1) and spear (+1). Cumans may not outnumber Lithuanians.",
+          "category": "Mercenaries",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 18,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Skirmishers","Inferior Fighters","Nomad Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Shield",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+               {
+              "name": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        }
+        
+ 
+      ]
+    },
 	  
 
 
