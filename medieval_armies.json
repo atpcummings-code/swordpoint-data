@@ -13928,7 +13928,7 @@
             ],
 "optionalEquipment": [
            {
-              "name": "Cloth Barding",
+              "name": "Cloth Barding (Rycerz)",
 		"targetProfile": "Rycerz",
               "pointsModifier": 1,
 		"equipmentAdded": ["Cloth Barding"],
@@ -13939,7 +13939,7 @@
               "cohesionModifier": 0
             },       
 {
-              "name": "Light Crossbow",
+              "name": "Light Crossbow (Strzeky)",
 		"targetProfile": "Strzeky",
               "pointsModifier": -1,
 		"equipmentAdded": ["Light Crossbow"],
