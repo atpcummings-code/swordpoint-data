@@ -17230,6 +17230,687 @@
 ]
     },
 
+"ordnance_burgundian": {
+      "armyName": "Ordnance Burgundian 1471 - 1477 AD",
+"armyValidation": [
+
+],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "OrdnanceLances",
+          "name": "Ordnance Lances",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 33
+        },
+          
+        {
+          "id": "OrdnanceFoot",
+          "name": "OrdnanceFoot",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 50,
+          "max": 100
+        },
+          {
+          "id": "Mercenaries",
+          "name": "Mercenaries",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 33
+        },
+			{
+          "id": "Artillery",
+          "name": "Artillery",
+          "constraintType": "pointsRatio",
+          "pointsThreshold": 333,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        }      
+        
+      ],
+      "units": [
+        {
+          "id": "ordnance_burgundian_charles_the_bold",
+          "name": "Charles the Bold",
+          "description": "May Ride a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": []
+
+        },
+        {
+          "id": "ordnance_burgundian_captain",
+          "name": "Captain",
+          "description": "May Ride a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "ordnance_burgundian_knights",
+          "name": "Knights",
+          "description": "Knights have full plate armour and lance. Superior Fighters. Shock Cavalry. May have barding (+1).",
+          "category": "OrdnanceLances",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 8,
+          "pointsPerBase": 28,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Full Plate Armour","Lance"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Household Guard",
+              "pointsModifier": 3,
+               "maxUnits": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stubborn","Veteran"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "ordnance_burgundian_dismounted_knights",
+          "name": "Dismounted Knights",
+          "description": "Dismounted Knights have full plate armour and double-handed weapon. Superior Fighters. Riding Horse.",
+          "category": "OrdnanceLances",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 31,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Full Plate Armour","Double-handed Weapon"],
+          "specialRules": ["Close Order","Superior Fighters","Riding Horses"],
+           "optionalEquipment": [
+             {
+              "name": "Household Guard",
+              "pointsModifier": 4,
+               "maxUnits": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stubborn","Veteran"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "ordnance_burgundian_retainers",
+          "name": "Retainers",
+          "description": "Retainers have lance and partial plate armour.",
+          "category": "OrdnanceLances",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 20,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Partial Plate Armour","Lance"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "ordnance_burgundian_dismounted_retainers",
+          "name": "Dismounted Retainers",
+          "description": "Dismounted Retainers have partial plate armour and halberd. Riding Horses",
+          "category": "OrdnanceLances",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Partial Plate Armour","Halberd"],
+          "specialRules": ["Close Order","Riding Horses"],
+           "optionalEquipment": []
+        },
+        {
+"id": "ordnance_burgundian_knights_retainers_cu",
+          "name": "Combined Unit Knights/Retainers",
+          "description": "Knights have full plate armour and lance. Superior Fighters. Shock Cavalry. May have barding (+1). Retainers have lance and partial plate armour. Retainers may form up to 50% of a Combine dunit with Knights.",
+          "category": "OrdnanceLances",
+          "type": "Cavalry", 
+          "minBases": 3,
+          "maxBases": 12,
+          "subProfiles": [
+            {
+              "name": "Knights",
+              "defence": 3,
+              "cohesion": 8,
+              "pointsPerBase": 28,
+              "minBases": 3,
+              "maxBases": 7,
+              "baseEquipment": ["Full Plate Armour","Lance"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"]
+            },
+            {
+              "name": "Retainers",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Units", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 7,
+              "pointsPerBase": 20,
+              "minBases": 1,
+              "maxBases": 4,
+              "maxPercentage": 50,
+              "baseEquipment": ["Partial Plate Armour","Lance"],
+          "specialRules": ["Open Order"]
+            }
+            
+            ],
+"optionalEquipment": [
+{
+              "name": "Barding",
+              "pointsModifier": 1,
+		"targetProfile": "Knights",
+		"equipmentAdded": ["Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+]
+},
+         {
+"id": "ordnance_burgundian_dismounted_kinghts_and_retainers_cu",
+          "name": "Combined Unit Dismounted Knights & Retainers",
+          "description": "Dismounted Knights have full plate armour and double-handed weapon. Superior Fighters. Riding Horse.  Dismounted Retainers have partial plate armour and halberd. Riding Horses Retainers form up to 50% of a Combined United with Knights,",
+          "category": "OrdnanceLances",
+          "type": "Infantry", 
+          "minBases": 3,
+          "maxBases": 12,
+          "subProfiles": [
+            {
+              "name": "Dismounted Knights",
+             "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 31,
+          "minBases": 3,
+          "maxBases": 11,
+          "baseEquipment": ["Full Plate Armour","Double-handed Weapon"],
+          "specialRules": ["Close Order","Superior Fighters","Riding Horses"]            
+},
+            {
+              "name": "Dismounted Retainers",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Units", "target": "all" } ] },
+              "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minBases": 3,
+          "maxBases": 6,
+"maxPercentage": 50,
+          "baseEquipment": ["Partial Plate Armour","Halberd"],
+          "specialRules": ["Close Order","Riding Horses"]
+            }
+            
+            ],
+"optionalEquipment": []
+         },
+        {
+          "id": "ordnance_burgundian_ordnance_archers",
+          "name": "Ordnance Archers",
+          "description": "Ordnance Archers have light armour, hand-and-a-half sword (counts as halberd) and longbow. Superior Fighters. May have Stakes (+2) and heavy armour (+2).",
+          "category": "OrdnanceFoot",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 8,
+          "pointsPerBase": 28,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Longbow","Light Armour","Hand-and-a-half Sword"],
+          "specialRules": ["Close Order","Superior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Stakes",
+              "pointsModifier": 2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stakes"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+  },
+        {
+          "id": "ordnance_burgundian_ordnance_pikemen",
+          "name": "Ordnance Pikemen",
+          "description": "Ordnance Pikemen have light armour, shield and pike. Massed Pike. May have heavy armour (+2).",
+          "category": "OrdnanceFoot",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Light Armour","Pike"],
+          "specialRules": ["Close Order","Massed Pike"],
+           "optionalEquipment": [
+            
+              {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+  },
+        {
+          "id": "ordnance_burgundian_ordnance_foot",
+          "name": "Ordnance Foot",
+          "description": "Ordnance Foot have light armour and crossbow or handgun. Open Order.",
+          "category": "OrdnanceFoot",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": [],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+            
+              {
+              "name": "Crossbow",
+                "disables": "Handgun",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Handgun",
+                "disables": "Crossbow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Handgun"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+  },
+        {
+          "id": "ordnance_burgundian_flemish_pikemen",
+          "name": "Flemish Pikemen",
+          "description": "Flemish Pikemen have a pike. Massed Pike. May have ligt armour (+2), or heavy armour (+4).",
+          "category": "Mercenaries",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Pike"],
+          "specialRules": ["Close Order","Massed Pike"],
+           "optionalEquipment": [
+            {
+              "name": "Light Armour",
+              "disables": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Heavy Armour",
+              "disables": "Light Armour",
+                "pointsModifier": 4,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            }
+           ]
+  },
+        {
+          "id": "ordnance_burgundian_english_archers",
+          "name": "English Archers",
+          "description": "English Archers have light armour and longbow. Veteran. They may have a hand-and-a-half sword (+2, counts as halberd) and heavy armour (+2). May be Stubborn (+2).. May be Riding Horses (+1) or have Stakes (+2).",
+          "category": "Mercenaries",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 20,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Longbow","Light Armour"],
+          "specialRules": ["Close Order","Veteran"],
+           "optionalEquipment": [
+             {
+              "name": "Stakes",
+               "disables": "Riding Horses",
+              "pointsModifier": 2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stakes"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Riding Horses",
+               "disables": "Stakes",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Stubborn",
+              "pointsModifier": 2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stubborn"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Hand-and-a-half Sword",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Hand-and-a-half Sword"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+  },
+       
+        {
+          "id": "ordnance_burgundian_feudal_knights",
+          "name": "Feudal Knights",
+          "description": "Feudal Knights have partial or full plate armour, lance and shield. Superior Fighters. Shock Cavalry. Impetuous. May have cloth barding (+1).",
+          "category": "Mercenaries",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Shield","Lance"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry","Impetuous"],
+           "optionalEquipment": [
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Full PLate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+         {
+          "id": "ordnance_burgundian_italian_mounted_crossbowmen",
+          "name": "Italian Mounted Crossbowmen",
+          "description": "Italian Mounted Crossbowmen have light armour and light crossbow.",
+          "category": "Mercenaries",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 17,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Light Armour","Light Crossbow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+		  {
+        
+          "id": "ordnance_burgundian_cannon",
+          "name": "Cannon",
+          "description": "One cannon and three crew. Up to three additional crew may be purchased (+5 each).",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "1 Extra Crew",
+              "disables": [
+                "2 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 5,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "1 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "2 Extra Crew",
+              "disables": [
+                "1 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "2 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+			   {
+              "name": "3 Extra Crew",
+              "disables": [
+                "1 Extra Crew","2 Extra Crew"
+              ],
+              "pointsModifier": 15,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "3 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Cannon",
+              "stats": {},
+              "pointsPerBase": 40,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 8
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    },
+        {
+        
+          "id": "ordnance_burgundian_organ_gun",
+          "name": "Organ Gun",
+          "description": "One Organ Gun and three crew. Up to three additional crew may be purchased (+5 each).",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "1 Extra Crew",
+              "disables": [
+                "2 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 5,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "1 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "2 Extra Crew",
+              "disables": [
+                "1 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "2 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+			  {
+              "name": "3 Extra Crew",
+              "disables": [
+                "1 Extra Crew","2 Extra Crew"
+              ],
+              "pointsModifier": 15,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "3 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Organ Gun",
+              "stats": {},
+              "pointsPerBase": 40,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 8
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    }
+]
+    },
+
+
+	  
 	  
 
 	  
