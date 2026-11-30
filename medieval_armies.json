@@ -14206,7 +14206,7 @@
               "name": "Halberd",
 		"targetProfile": ["Retainers/Freemen (Front Row)","Retainers","Retainers/Freemen (Rear Row)"],
               "pointsModifier": 2,
-				 "disables": [
+				 "disables": ["Crossbow (Retainers Front & Rear Rows)"],
 		"equipmentAdded": ["Halberd"],
                "equipmentRemoved": ["Spear"],
               "rulesAdded": [],
