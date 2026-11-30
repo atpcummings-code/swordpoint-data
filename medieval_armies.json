@@ -14543,8 +14543,8 @@
       ]
     },
 	  
-"mongol_conquest_and_empire_conquest": {
-      "armyName": "Mongol Conquest and Empire (Conquest) 1525 - 1526 AD",
+"moghul_conquest_and_empire_conquest": {
+      "armyName": "Moghul Conquest and Empire (Conquest) 1525 - 1526 AD",
   "armyValidation": [ 
 { "ids": ["moghul_conquest_and_empire_conquest_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["moghul_conquest_and_empire_conquest_turco_mongol_cavalry", "moghul_conquest_and_empire_conquest_elite_cavalry"], "ratio": 2, "countBy": "units" },
 	  { "ids": ["moghul_conquest_and_empire_conquest_zarbzan_cables"], "expression": "lessThan", "compareWith": ["moghul_conquest_and_empire_conquest_zarbzan"], "countBy": "units" } 
@@ -15500,8 +15500,8 @@
         }
       ]
     },
-	  "mongol_conquest_and_empire_empire": {
-      "armyName": "Mongol Empire and Conquest (Empire) 1527 - 1559 AD",
+	  "moghul_conquest_and_empire_empire": {
+      "armyName": "Moghul Empire and Conquest (Empire) 1527 - 1559 AD",
   "armyValidation": [ 
 { "ids": ["moghul_conquest_and_empire_empire_turco_mongol_horse_archers"], "expression": "lessThanOrEqual", "compareWith": ["moghul_conquest_and_empire_empire_turco_mongol_cavalry", "moghul_conquest_and_empire_empire_elite_cavalry"], "ratio": 2, "countBy": "units" },
 	  { "ids": ["moghul_conquest_and_empire_empire_zarbzan_cables"], "expression": "lessThan", "compareWith": ["moghul_conquest_and_empire_empire_zarbzan"], "countBy": "units" } 
