@@ -16807,7 +16807,7 @@
           "minBases": 3,
           "maxBases": 8, 
           "baseEquipment": ["Full Plate Armour","Lance"],
-          "specialRules": ["Open Order","Shock Cavalry",
+          "specialRules": ["Open Order","Shock Cavalry"],
            "optionalEquipment": [
              {
               "name": "Barding",
