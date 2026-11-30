@@ -14775,7 +14775,7 @@
         {
           "id": "moghul_conquest_and_empire_conquest_dismounted_elites",
           "name": "Dismounted Elites",
-          "description": "Dismounted Elites have light armour, bow and shield. Superior Fighters. Superior Shooters. Riding Horses. May have heavy armour (+2). May be fielded in Open Order costing 24 points per base",
+          "description": "Dismounted Elites have light armour, bow, Spear and shield. Superior Fighters. Superior Shooters. Riding Horses. May have heavy armour (+2). May be fielded in Open Order costing 24 points per base",
           "category": "Infantry",
           "type": "Infantry",
           "defence": 5,
@@ -15770,7 +15770,7 @@
         {
           "id": "moghul_conquest_and_empire_empire_dismounted_elites",
           "name": "Dismounted Elites",
-          "description": "Dismounted Elites have light armour, bow and shield. Superior Fighters. Superior Shooters. Riding Horses. May have heavy armour (+2). May be fielded in Open Order costing 24 points per base",
+          "description": "Dismounted Elites have light armour, bow, Spear and shield. Superior Fighters. Superior Shooters. Riding Horses. May have heavy armour (+2). May be fielded in Open Order costing 24 points per base",
           "category": "Infantry",
           "type": "Infantry",
           "defence": 5,
