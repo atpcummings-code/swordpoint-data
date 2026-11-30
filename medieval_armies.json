@@ -12317,7 +12317,7 @@
 
 
 "medieval_russian_early": {
-      "armyName": "Medieval Russian (Early Russian) 1100 - 1500 AD",
+      "armyName": "Medieval Russian (Early Russian) 1100 - 1250 AD",
   "armyValidation": [ 
 
  ],
@@ -12843,7 +12843,7 @@
     },
 	  
 "medieval_russian_post_mongol": {
-      "armyName": "Medieval Russian (Post Mongol Conquest) 1100 - 1500 AD",
+      "armyName": "Medieval Russian (Post Mongol Conquest) 1251 - 1500 AD",
   "armyValidation": [ 
 
  ],
@@ -13387,6 +13387,7 @@
           "description": "One gun and three crew. Up to three additional crew may be purchased (+5 each).",
           "category": "Artillery",           
           "type": "Artillery",
+			"maxCountAllowed": 2,
           "minBases": 1,
           "maxBases": 1,
           "optionalEquipment": [
