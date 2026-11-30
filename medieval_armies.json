@@ -14129,7 +14129,7 @@
         {
           "id": "later_polish_retainers_freemen_cf",
           "name": "Combined Formation Retainers/Freemen Retainers",
-          "description": "Retainers have spear, light armour and shield. May exchange shield for large shield (+2). May exchange spear for halberd (+2). Freemen have spear and shield. May exchange shield for large shield (+2). May exchanged spear and shield  for double-handed weapon (free). They may have light armour (+2). Freemen form up to 50% of a Combined Formation with Retainers. Freemen armed with crossbow ma shoot over the front ranks of spearmen at full effect.",
+          "description": "Retainers have spear, light armour and shield. May exchange shield for large shield (+2). May exchange spear for halberd (+2). Freemen have spear and shield. May exchange shield for large shield (+2). May exchanged spear and shield for double-handed weapon (free). They may have light armour (+2). All may exchange spear and shield for crossbow (+2). Freemen form up to 50% of a Combined Formation with Retainers. Crossbow armed troops may shoot over the front ranks of spearmen at full effect.",
     "category": "Infantry",      
 	"type": "Infantry",
           "minBases": 3,
@@ -14206,6 +14206,7 @@
               "name": "Halberd",
 		"targetProfile": ["Retainers/Freemen (Front Row)","Retainers","Retainers/Freemen (Rear Row)"],
               "pointsModifier": 2,
+				 "disables": [
 		"equipmentAdded": ["Halberd"],
                "equipmentRemoved": ["Spear"],
               "rulesAdded": [],
@@ -14216,7 +14217,7 @@
 {
               "name": "Double-handed Weapon",
 		"targetProfile":["Freemen"],
-               "disables": "Large Shield",
+               "disables": ["Large Shield","Freemen"],
               "pointsModifier": 0,
 		"equipmentAdded": ["Double-handed Weapon"],
                "equipmentRemoved": ["Spear","Shield"],
@@ -14253,7 +14254,7 @@
 		"targetProfile":["Freemen"],
               "pointsModifier": 2,
 		"equipmentAdded": ["Crossbow"],
-               "equipmentRemoved": [],
+               "equipmentRemoved": ["Spear","Shield"],
               "rulesAdded": [],
               "rulesRemoved": [],
               "defenceModifier": 0,
@@ -14262,9 +14263,9 @@
 {
               "name": "Crossbow (Retainers Front & Rear Rows)",
 		"targetProfile":["Retainers/Freemen (Front Row)","Retainers/Freemen (Rear Row)"],
-              "pointsModifier": 0,
+              "pointsModifier": 2,
 		"equipmentAdded": ["Crossbow"],
-               "equipmentRemoved": [],
+               "equipmentRemoved": ["Spear","Shield"],
               "rulesAdded": [],
               "rulesRemoved": [],
               "defenceModifier": 0,
