@@ -7711,7 +7711,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,
-          "alliedArmyKeys": [ { "key": ""},{"key": "alans", "supplement":"classical_armies"}  ],
+          "alliedArmyKeys": [ { "key": "medieval_byzantine"},{"key": "alans", "supplement":"classical_armies"}  ],
           "maxAlliedArmiesAllowed": 1
         }
         
@@ -7964,7 +7964,93 @@
               "cohesionModifier": 0
             }
            ]
-        }
+        },
+		  {
+          "id": "medieval_albania_stradiots",
+          "name": "Stradiots",
+          "description": "Stradiots have light armour bow or light crossbow, Spear and shield. Superior Fighters. Evade.  May have lance (+1).",
+          "category": "Allies",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 25,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour","Spear","Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Evade"],
+           "optionalEquipment": [
+             {
+              "name": "Bow",
+               "disables": "Light Crossbow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light Crossbow",
+               "disables": "Bow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Light Crossbow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Lance",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Lance"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "medieval_albania_stradiot_skirmishers",
+          "name": "Stradiot Skirmishers",
+          "description": "Stradiots Skirmishers have bow or light crossbow, Spear and shield. Superior Fighters. Skirmishers.",
+          "category": "Allies",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 8,
+          "pointsPerBase": 22,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Skirmishers","Superior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Bow",
+               "disables": "Light Crossbow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light Crossbow",
+               "disables": "Bow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Light Crossbow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
         
       ]
     },	  
