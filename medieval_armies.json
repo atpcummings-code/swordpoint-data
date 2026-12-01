@@ -19482,8 +19482,9 @@
 "medieval_persia": {
       "armyName": "Medieval Persia 1405 - 1502 AD",
   "armyValidation": [ 
-    { "type": "linkedEquipment", "unitIds": ["medieval_persia_superior_horse", "medieval_persia_iranian_horse", "medieval_persia_turcomen","medieval_persia_tartar_kurd_or_georgian_horse_archers"], "equipment": "Stubborn" }
+    
  ],
+	{ "type": "linkedEquipment", "unitIds": ["medieval_persia_superior_horse", "medieval_persia_iranian_horse", "medieval_persia_turcomen","medieval_persia_tartar_kurd_or_georgian_horse_archers"], "equipment": "Stubborn" },
 	    "categories": [
         {
           "id": "Commanders",
