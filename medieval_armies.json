@@ -18223,7 +18223,7 @@
         {
           "id": "medieval_byzantine_early_militia_spearmen",
           "name": "Militia Spearmen",
-          "description": "ilitia Spearmen have spear and shield. Inferior Fighters. May exchange spear for throwing spear (+2).",
+          "description": "Militia Spearmen have spear and shield. Inferior Fighters. May exchange spear for throwing spear (+2).",
           "category": "Infantry",
           "type": "Infantry",
           "defence": 6,
@@ -18978,7 +18978,7 @@
         {
           "id": "medieval_byzantine_late_militia_spearmen",
           "name": "Militia Spearmen",
-          "description": "ilitia Spearmen have spear and shield. Inferior Fighters. May exchange spear for throwing spear (+2).",
+          "description": "Militia Spearmen have spear and shield. Inferior Fighters. May exchange spear for throwing spear (+2).",
           "category": "Infantry",
           "type": "Infantry",
           "defence": 6,
