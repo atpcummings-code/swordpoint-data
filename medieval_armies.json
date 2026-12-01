@@ -17909,6 +17909,758 @@
 ]
     },
 
+"medieval_byzantine_early": {
+      "armyName": "Medieval Byzantine (Early) 1261 - 1420 AD",
+  "armyValidation": [ 
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25
+        },
+        {
+          "id": "Infantry",
+          "name": "Infantry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25
+        },
+        {
+          "id": "Allies",
+          "name": "Allies & Mercenaries",
+         "description": "The army may also take allies from the Medieval Serbian, Medieval Bulgarian, Ottoman Turks (not janissaries) or Italian City States (not from more than one lists at a time.",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 95,
+          "alliedArmyKeys": [ { "key": "medieval_bulgaria"}, { "key": "medieval_serbia_early"},{ "key": "medieval_serbia_mid"},{ "key": "medieval_serbia_late"},{ "key": "later_italian_city_states_florence"},{ "key": "later_italian_city_states_milan"},{ "key": "later_italian_city_states_papal"},{ "key": "later_italian_city_states_naples"},{ "key": "later_italian_city_states_venice"},{ "key": "ottoman_turks_early"} ],
+          "maxAlliedArmiesAllowed": 1
+        }
+        
+      ],
+      "units": [
+        {
+          "id": "medieval_byzantine_early_general",
+          "name": "General",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "medieval_byzantine_early_noble",
+          "name": "Noble",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "medieval_byzantine_early_guard_cavalry_oiketai",
+          "name": "Guard Cavalry (Oiketai)",
+          "description": "Guard Cavalry (Oiketai) have heavy armour, spear, bow and shield. Superior Fighters.",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 8,
+          "pointsPerBase": 23,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Spear","Shield","Bow","Heavy Armour"],
+          "specialRules": ["Open Order","Superior Fighters"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "medieval_byzantine_early_dismounted_guards",
+          "name": "Dismounted Guards",
+          "description": "Dismounted Guards have heavy armour, spear, bow and shield. Superior Fighters.",
+          "category": "Cavalry",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 28,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield","Bow","Heavy Armour"],
+          "specialRules": ["Close Order","Superior Fighters"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "medieval_byzantine_early_regular_cavalry",
+          "name": "Regular Cavalry",
+          "description": "Regular Cavalry have light armour, spear and shield. May have heavy armour (+1). Units without heavy armour may instead be fielded as Skirmishers",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 18,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour","Spear","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Heavy Armour",
+               "disables": "Skirmishers",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Skirmishers",
+               "disables": "Heavy Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "duchy_of_achaia_guards_regular_cavalry_cf",
+          "name": "Combined Formation Guards/Regular Cavalry",
+          "description": "Guard Cavalry (Oiketai) have heavy armour, spear, bow and shield. Superior Fighters. Regular Cavalry have light armour, spear and shield. May have heavy armour (+1). Regular cavalry form up to 50% of the rear ranks of a Combined Formation with Guard Cavalry",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "minBases": 3,
+          "maxBases": 8,
+          "subProfiles": [
+            {
+              "name": "Guard Cavalry (Oiketai)",
+              "defence": 3,
+              "cohesion": 8,
+              "pointsPerBase": 23,
+              "minBases": 3,
+              "maxBases": 7,
+              "baseEquipment": ["Spear","Shield","Bow","Heavy Armour"],
+          "specialRules": ["Open Order","Superior Fighters"]
+            },
+            {
+              "name": "Regular Cavalry",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 7,
+              "pointsPerBase": 18,
+              "minBases": 1,
+              "maxBases": 4,
+              "maxPercentage": 50,
+              "baseEquipment": ["Light Armour","Spear","Shield"],
+          "specialRules": ["Open Order"]
+            }
+            
+            ],
+"optionalEquipment": [
+{
+              "name": "Heavy Armour",
+"targetProfile": "Regular Cavalry",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           
+            ]
+            }, 
+       
+		  {
+          "id": "medieval_byzantine_early_regular_spearmen",
+          "name": "Regular Spearmen",
+          "description": "Regular Spearmen have spear and shield. Shieldwall. They may have light armour (+2) and darts (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Close Order","Shieldwall"],
+           "optionalEquipment": [
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Darts",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Darts"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_bulgaria_spearmen_archers_cf",
+          "name": "Combined Formation Spearmen/Archers",
+          "description": "Regular Spearmen have spear and shield. Shieldwall. They may have light armour (+2) and darts (+2). Up to half the figures exchange spear and shield for bow (free) to form a Combined Formation with the remaining Spearmen.",
+    "category": "Infantry",      
+	"type": "Infantry",
+          "minBases": 3,
+          "maxBases": 12,
+	  "combinedFormation": 
+		[
+{ "label": "25%", "disableSubProfiles": ["Archers","Spearmen/Archers (Front Row)"]},		
+{ "label": "50%", "disableSubProfiles": ["Spearmen/Archers (Front Row)","Spearmen/Archers (Rear Row)" ]}
+		],
+          "subProfiles": [
+             {
+              "name": "Spearmen/Archers (Front Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 6,
+              "cohesion": 7,
+	          "pointsPerBase": 16,
+              "minBases": 3,
+	"maxBases": 6,
+          "baseEquipment": ["Spear", "Shield","Bow"],
+          "specialRules": ["Close Order","Shieldwall"]
+            },
+			  {
+              "name": "Spearmen",
+		"onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+            	"defence": 6,
+          	"cohesion": 7,
+          	"pointsPerBase": 16,
+              "minBases": 3,
+              "maxBases": 6,
+          "baseEquipment": ["Spear", "Shield"],
+          "specialRules": ["Close Order","Shieldwall"]
+            },
+            {
+              "name": "Archers",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "minBases": 1,
+		"maxBases": 6,
+              "defence": 7,
+              "cohesion": 6,
+              "pointsPerBase": 16,
+		      "compareWithSubProfile": { "name": "Spearmen", "expression": "lessThanOrEqual", "ratio": 1 },
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Close Order"]
+            },
+
+			  {
+              "name": "Spearmen/Archers (Rear Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+			  "compareWithSubProfile": { "name": "Spearmen", "expression": "lessThanOrEqual", "ratio": 1 },
+              "defence": 6,
+              "cohesion": 7,
+	          "pointsPerBase": 16,
+              "minBases": 1,
+    	"maxBases": 6,
+          "baseEquipment": ["Spear", "Shield","Bow"],
+          "specialRules": ["Close Order","Shieldwall"]
+            }
+
+            ],
+	"optionalEquipment": [
+{
+              "name": "Light Armour",
+		"targetProfile": ["Spearmen/Archers (Rear Row)","Spearmen","Spearmen/Archers (Front Row)"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Darts",
+        	"targetProfile": ["Spearmen/Archers (Rear Row)","Spearmen","Spearmen/Archers (Front Row)"],
+              "pointsModifier": 2,
+		"equipmentAdded": ["Darts"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+
+]
+        },
+        {
+          "id": "medieval_byzantine_early_militia_spearmen",
+          "name": "Militia Spearmen",
+          "description": "ilitia Spearmen have spear and shield. Inferior Fighters. May exchange spear for throwing spear (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 10,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Close Order","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Throwing Spear",
+              "pointsModifier": 2,
+      		"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": ["Spear"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+
+{
+          "id": "medieval_byzantine_early_skirmishers",
+          "name": "Skirmishers",
+          "description": "Skirmishers have a sling or javelins and shield. Inferior Fighters. Inferior Shooters. Skirmishers.  May replace sling or javelin with bow (free) or crossbow (+1).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 5,
+          "pointsPerBase": 4,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Shield"],
+          "specialRules": ["Skirmishers","Inferior Fighters","Inferior Shooters"],
+           "optionalEquipment": [
+             {
+              "name": "Sling",
+               "disables": "Javelins",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Sling"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Javelins",
+               "disables": "Sling",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Javelins"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Bow",
+               "disables": ["Sling","Javelins","Crossbow"],
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Crossbow",
+               "disables": ["Sling","Javelins","Bow"],
+              "pointsModifier": 1,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_turkopoloi",
+          "name": "Turkopoloi",
+          "description": "Turkopoloi have a bow. Skirmishers. Nomad Cavalry. May have shield (+1) and spear (+1).",
+          "category": "Allies",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 5,
+          "pointsPerBase": 18,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Skirmishers","Nomad Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Shield",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_latinikoi_knights",
+          "name": "Latinikoi Knights",
+          "description": "Latinikoi Knights have heavy armour, lance and shield. Superior Fighters. Shock Cavalry. May have partial plate armour (free) and cloth barding (+1).",
+          "category": "Allies",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 8,
+          "pointsPerBase": 27,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Lance","Shield","Heavy Armour"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": ["Heavy Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_dismounted_knights",
+          "name": "Dismounted Knights",
+          "description": "Dismounted Knights have heavy armour, spear and shield. Superior Fighters. May have partial plate armour (free). May have halberd or two-handed weapon (+2).",
+          "category": "Allies",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield","Heavy Armour"],
+          "specialRules": ["Close Order","Superior Fighters"],
+           "optionalEquipment": [
+        
+             {
+              "name": "Partial Plate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": ["Heavy Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Halberd",
+                "disables": "Two-handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Two-handed Weapon",
+                "disables": "Halberd",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Two-handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_latinikoi_infantry",
+          "name": "Latinikoi Infantry",
+          "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4).",
+          "category": "Allies",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+        
+             {
+              "name": "Light Armour",
+               "disables": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+               {
+              "name": "Heavy Armour",
+                  "disables": "Light Armour",
+              "pointsModifier": 4,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            }
+              
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_latinikoi_infantry_mo",
+          "name": "Mixed Order Latinikoi Infantry/Crossbowmen",
+          "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4). Mixed Order with up to half teh units figures exchanging spear and shield for crossbow (+2)",
+    "category": "Infantry",      
+	"type": "Infantry",
+          "minBases": 3,
+          "maxBases": 12,
+          "subProfiles": [
+            {
+              "name": "Latinikoi Infantry",
+            	"defence": 6,
+          	"cohesion": 6,
+          	"pointsPerBase": 12,
+              "minBases": 3,
+              "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Close Order"]
+            },
+            {
+              "name": "Crossbowmen",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Mixed Order", "target": "all" } ] },
+              "defence": 7,
+              "cohesion": 6,
+              "pointsPerBase": 14,
+              "minBases": 1,
+              "maxBases": 6,
+              "maxPercentage": 50,
+              "baseEquipment": ["Crossbow"],
+              "specialRules": ["Close Order"]
+            }
+            
+            ],
+	"optionalEquipment": [
+{
+              "name": "Light Armour (Latinikoi Infantry)",
+               "disables": "Heavy Armour (Latinikoi Infantry)",
+              "pointsModifier": 2,
+		"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+               {
+              "name": "Heavy Armour (Latinikoi Infantry)",
+                  "disables": "Light Armour (Latinikoi Infantry)",
+              "pointsModifier": 4,
+		"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+{
+              "name": "Light Armour (Crossbowmen)",
+               "disables": "Heavy Armour (Crossbowmen)",
+              "pointsModifier": 2,
+		"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+               {
+              "name": "Heavy Armour (Crossbowmen)",
+                  "disables": "Light Armour (Crossbowmen)",
+              "pointsModifier": 4,
+		"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            }
+]
+        },
+        {
+          "id": "medieval_byzantine_early_latinikoi_crossbowmen",
+          "name": "Latinikoi Crossbowmen",
+          "description": "Latinikoi Crossbowmen have a crossbow. Open Order.. May have light armour (+2) and shield (+2).",
+          "category": "Allies",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 11,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Crossbow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+        
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+               {
+              "name": "Shield",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+              
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_italian_maa",
+          "name": "Italian Men-at-Arms",
+          "description": "Italian Men-at-Arms have partial plate armour and shield. Superior Fighters. May have halberd or two-handed weapon (+2)",
+          "category": "Allies",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 24,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Partial Plate Armour","Shield"],
+          "specialRules": ["Close Order", "Superior Fighters"],
+           "optionalEquipment": [
+        
+        {
+              "name": "Halberd",
+                "disables": "Two-handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Two-handed Weapon",
+                "disables": "Halberd",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Two-handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+              
+           ]
+        },
+        {
+          "id": "medieval_byzantine_early_italian_handgunners",
+          "name": "Italian Handgunners",
+          "description": "Italian Handgunners have light armour and handgun. Open Order.",
+          "category": "Allies",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Handgun","Light Armour"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "medieval_byzantine_early_italian_or_anatolian_hillmen",
+          "name": "Italian or Anatolian Hillmen",
+          "description": "Italian or Anatolian Hillmen have javelins and shield. Inferior Fighters. Inferior Shooters. Open Order.",
+          "category": "Allies",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 5,
+          "pointsPerBase": 6,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Javelins","Shield"],
+          "specialRules": ["Open Order","Inferior Fighters","Inferior Shooters"],
+           "optionalEquipment": []
+        }
+        
+      ]
+    },
+
+	  
 
 	  
 	  
