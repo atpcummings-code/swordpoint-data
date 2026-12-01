@@ -13983,7 +13983,7 @@
         {
           "id": "later_polish_rycerz_strzeky_cf",
           "name": "Combined Formation Rycerz/Strzeky",
-          "description": "Rycerz have heavy armour, shield and lance. Superior Fighters. Shock Cavalry. May have cloth barding (+1). Strzeky have spear, light armour and shield. They may exchange spear and shield for light crossbow (-1). Strzeky form up to 50% of a Combined Formation with Rycerz. If armed with ligt crossbow, the front row of crossbowmen bases may shoot over any front rank(s) at full effect.",
+          "description": "Rycerz have heavy armour, shield and lance. Superior Fighters. Shock Cavalry. May have cloth barding (+1). Strzeky have spear, light armour and shield. They may exchange spear and shield for light crossbow (-1). Strzeky form up to 50% of a Combined Formation with Rycerz. If armed with light crossbow, the front row of crossbowmen bases may shoot over any front rank(s) at full effect.",
           "category": "Cavalry",
           "type": "Cavalry",
           "minBases": 3,
@@ -15036,7 +15036,7 @@
         
           "id": "moghul_conquest_and_empire_conquest_zarbzan",
           "name": "Zarbzan",
-          "description": "A Zarbzan is a ligt gun mounted on a cart It may be pushed along by its crew with a move of 160mm but may not fire in a turn in which it moved.",
+          "description": "A Zarbzan is a light gun mounted on a cart It may be pushed along by its crew with a move of 160mm but may not fire in a turn in which it moved.",
           "category": "Artillery",           
           "type": "Artillery",
           "minBases": 1,
@@ -16031,7 +16031,7 @@
         
           "id": "moghul_conquest_and_empire_empire_zarbzan",
           "name": "Zarbzan",
-          "description": "A Zarbzan is a ligt gun mounted on a cart It may be pushed along by its crew with a move of 160mm but may not fire in a turn in which it moved.",
+          "description": "A Zarbzan is a light gun mounted on a cart It may be pushed along by its crew with a move of 160mm but may not fire in a turn in which it moved.",
           "category": "Artillery",           
           "type": "Artillery",
           "minBases": 1,
@@ -17589,7 +17589,7 @@
         {
           "id": "ordnance_burgundian_flemish_pikemen",
           "name": "Flemish Pikemen",
-          "description": "Flemish Pikemen have a pike. Massed Pike. May have ligt armour (+2), or heavy armour (+4).",
+          "description": "Flemish Pikemen have a pike. Massed Pike. May have light armour (+2), or heavy armour (+4).",
           "category": "Mercenaries",
           "type": "Infantry",
           "defence": 7,
@@ -19582,7 +19582,7 @@
         {
           "id": "medieval_persia_iranian_horse",
           "name": "Iranian Horse",
-          "description": "Iranian Horse have ligt armour, spear, bow and shield. May have heavy armour (+1) and barding (+1)",
+          "description": "Iranian Horse have light armour, spear, bow and shield. May have heavy armour (+1) and barding (+1)",
           "category": "Cavalry",
           "type": "Cavalry",
           "defence": 4,
