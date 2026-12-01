@@ -18504,6 +18504,7 @@
 	"optionalEquipment": [
 {
               "name": "Light Armour (Latinikoi Infantry)",
+	"targetProfile": "Latinikoi Infantry",
                "disables": "Heavy Armour (Latinikoi Infantry)",
               "pointsModifier": 2,
 		"equipmentAdded": ["Light Armour"],
@@ -18517,6 +18518,7 @@
               "name": "Heavy Armour (Latinikoi Infantry)",
                   "disables": "Light Armour (Latinikoi Infantry)",
               "pointsModifier": 4,
+				   "targetProfile": "Latinikoi Infantry",
 		"equipmentAdded": ["Heavy Armour"],
                "equipmentRemoved": [],
               "rulesAdded": [],
@@ -18528,6 +18530,7 @@
               "name": "Light Armour (Crossbowmen)",
                "disables": "Heavy Armour (Crossbowmen)",
               "pointsModifier": 2,
+	"targetProfile": "Crossbowmen",
 		"equipmentAdded": ["Light Armour"],
                "equipmentRemoved": [],
               "rulesAdded": [],
@@ -18539,6 +18542,7 @@
               "name": "Heavy Armour (Crossbowmen)",
                   "disables": "Light Armour (Crossbowmen)",
               "pointsModifier": 4,
+				   "targetProfile": "Crossbowmen",
 		"equipmentAdded": ["Heavy Armour"],
                "equipmentRemoved": [],
               "rulesAdded": [],
