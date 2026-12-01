@@ -1515,7 +1515,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,
-          "alliedArmyKeys": [ { "key": "medieval_bulgaria"}, { "key": "medieval_serbia_early"},{ "key": "medieval_serbia_late"},{ "key": "medieval_serbia_early"},{ "key": "medieval_byzantine"},{ "key": "later_italian_city_states_venice"} ],
+          "alliedArmyKeys": [ { "key": "medieval_bulgaria"}, { "key": "medieval_serbia_early"},{ "key": "medieval_serbia_late"},{ "key": "medieval_serbia_early"},{ "key": "medieval_byzantine_late"},{ "key": "later_italian_city_states_venice"} ],
           "maxAlliedArmiesAllowed": 1
         }
         
@@ -10849,7 +10849,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,"alliedArmyKeys": [ 
-{ "key": "medieval_bulgaria"},{ "key": "later_medieval_hungarian"} ,{ "key": "medieval_polish"},{ "key": "ottoman_turks"},{ "key": "medieval_serbia_mid"},{ "key": "medieval_serbia_late"}
+{ "key": "medieval_bulgaria"},{ "key": "later_medieval_hungarian"} ,{ "key": "medieval_polish"},{ "key": "ottoman_turks_early"},{ "key": "ottoman_turks_late},{ "key": "medieval_serbia_mid"},{ "key": "medieval_serbia_late"}
 ],
           "maxAlliedArmiesAllowed": 1
         }
