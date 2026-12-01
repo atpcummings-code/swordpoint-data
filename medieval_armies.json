@@ -19851,6 +19851,406 @@
       ]
     },
 
+"hussite": {
+      "armyName": "Hussite 1420 - 1434 AD",
+  "armyValidation": [ 
+    { "ids": ["hussite_taranisces"], "expression": "lessThanOrEqual", "compareWith": ["hussite_wagons"], "ratio": 2, "countBy": "bases", "perN": true } 
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25
+        },
+        {
+          "id": "Infantry",
+          "name": "War Wagons & Infantry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 50,
+          "max": 100
+        },
+        {
+          "id": "Mercenaries",
+          "name": "Mercenaries",
+         "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 10
+        },
+          {
+          "id": "Artillery",
+          "name": "Artillery",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25
+        },
+            {
+          "id": "Allies",
+          "name": "Allies",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25,
+          "alliedArmyKeys": [ { "key": "later_polish"} ],
+          "maxAlliedArmiesAllowed": 1
+        }
+        
+      ],
+      "units": [
+        {
+          "id": "hussite_general",
+          "name": "General",
+          "description": "May Ride a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 10,
+          "pointsPerBase": 50,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "hussite_captain",
+          "name": "Captain",
+          "description": "May Ride a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "hussite_bohemians",
+          "name": "Bohemians",
+          "description": "Bohemians have partial plate armour, lance and shield. Superior Fighters. Shock Cavalry. May have cloth barding (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 8,
+          "pointsPerBase": 25,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["lance","Shield","Partial Plate Armour"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "hussite_hussites",
+          "name": "Hussites",
+          "description": "Hussites have light armour, spear and shield. May have heavy armour (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 18,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Spear","Shield","light Armour"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Heavy Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+        {
+          "id": "hussite_crossbowmen",
+          "name": "Crossbowmen",
+          "description": "Crossbowmen have a light crossbow. Inferior Fighters. Skirmishers. May have light armour (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Light Crossbow"],
+          "specialRules": ["Skirmishers","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Light Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+
+{
+         "id": "hussite_wagons",
+          "name": "Wagons",
+          "description": "Wagons form a Wagon Tabor. There is one base of defenders per wagon in the Tabor. Defenders have light armour and halberd.. May exchange halberd for crossbow or handgun (+2). May be stubborn (+2)..",
+          "category": "Infantry",
+          "type": "Wagons",
+          "minBases": 0,
+          "maxBases": 5,
+          "subProfiles": [
+            {
+              "name": "Wagons",
+              "stats": {},
+              "pointsPerBase": 10,
+              "specialRules": [
+                "Wagon Tabor"
+              ]
+            },
+            {
+              "name": "Defenders",
+              "stats": {
+                "D": 4,
+                "C": 8
+              },
+              "pointsPerBase": 24,
+              "baseEquipment": [
+                "Light Armour",
+                "Halberd"
+              ],
+              "specialRules": [
+               
+              ]
+            }
+          ],
+          "optionalEquipment": [
+            {
+              "name": "Crossbow",
+              "disables": "Handgun",
+              "pointsPerBase": 2,
+              "targetProfile": "Defenders",
+              "equipmentAdded": [
+                "Crossbow"
+              ],
+              "equipmentRemoved": ["Halberd"]
+            },
+            {
+              "name": "Handgun",
+              "disables": "Crossbow",
+              "pointsPerBase": 2,
+              "targetProfile": "Defenders",
+              "equipmentAdded": ["Crossbow"],
+              "equipmentRemoved": ["Halberd"]
+            },
+            {
+              "name": "Stubborn",
+              "pointsPerBase": 2,
+              "targetProfile": "Defenders",
+              "equipmentAdded": [],
+              "equipmentRemoved": [],
+              "rulesAdded": ["Stubborn"]
+            }
+          ]
+        },
+        
+        
+       
+		  {
+          "id": "hussite_foot_soldier",
+          "name": "Foot Soldier",
+          "description": "Foot Soldiers have light armour and halberd. May be Stubborn (+2). They may have heavy armour (+2) and Pavises (+4). Any hussite infantry unit may start the game deployed behind defences (Chains between two tabors)for +10 oints (per unit) As long as the unit does not move it counts as being behind a defended obstacle when fighting to the front. ",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Light Armour","Halberd"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Chains",
+              "pointsPerUnit": 10,
+				"equipmentAdded": ["Chains"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Pavise",
+              "pointsModifier": 4,
+				"equipmentAdded": ["Pavise"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+        
+
+
+        {
+        
+          "id": "hussite_taranisces",
+          "name": "Taranisces",
+          "description": "The unit is composed of a Taranisces gun and two crewmen. Taranisces count as artillery with a range of 24\", and cause D3-1 hits (though a succesful shot will always casue at elast one hit). The guns may swivel and fire without penalty, but must be mounted on a designated side of its wagon.  You may have up to one Taranisces gun for every two War Wagons or tabor wagons fielded in your army",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [],
+          "subProfiles": [
+            {
+              "name": "Taranisces",
+              "stats": {},
+              "pointsPerBase": 20,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 6
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    },
+        {
+        
+          "id": "hussite_cannon",
+          "name": "Cannon",
+          "description": "OThe unit is composed of a cannon and three crewmen.  Up to three additional crewmen may be added for +5 points each.  A cannon may be placed between two wagons and defended by a chain hubng between them for 10 points. The crew may then stand to defend their gun, counting as a single open order base. ",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "1 Extra Crew",
+              "disables": [
+                "2 Extra Crew",
+                "3 Extra Crew"
+              ],
+              "pointsModifier": 5,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "1 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "2 Extra Crew",
+              "disables": [
+                "1 Extra Crew",
+                "3 Extra Crew"
+              ],
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "2 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "3 Extra Crew",
+              "disables": [
+                "1 Extra Crew",
+                "2 Extra Crew"
+              ],
+              "pointsModifier": 15,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "3 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "Chains",
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+				"equipmentAdded": ["Chains"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Cannon",
+              "stats": {},
+              "pointsPerBase": 40,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 6
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    }
+        
+      ]
+    },
 	  
 	  
 
