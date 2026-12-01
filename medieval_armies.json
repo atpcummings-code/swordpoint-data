@@ -17353,7 +17353,7 @@
           "type": "Infantry",
           "defence": 4,
           "cohesion": 8,
-          "pointsPerBase": 31,
+          "pointsPerBase": 29,
           "minBases": 3,
           "maxBases": 12,
           "baseEquipment": ["Full Plate Armour","Double-handed Weapon"],
@@ -17380,7 +17380,7 @@
           "type": "Cavalry",
           "defence": 4,
           "cohesion": 7,
-          "pointsPerBase": 20,
+          "pointsPerBase": 19,
           "minBases": 3,
           "maxBases": 8,
           "baseEquipment": ["Partial Plate Armour","Lance"],
@@ -17550,7 +17550,7 @@
         {
           "id": "ordnance_burgundian_ordnance_foot",
           "name": "Ordnance Foot",
-          "description": "Ordnance Foot have light armour and crossbow or handgun. Open Order.",
+          "description": "Ordnance Foot have light armour and crossbow or handgun. Open Order. May have Pavise (+4). May form as Skirmihsers for 8pts per base, without Pavises.",
           "category": "OrdnanceFoot",
           "type": "Infantry",
           "defence": 6,
@@ -17583,6 +17583,28 @@
               "rulesRemoved": [],
               "defenceModifier": 0,
               "cohesionModifier": 0
+            },
+			   {
+              "name": "Pavise",
+				   "disables": "Skirmishers",
+              "pointsModifier": 4,
+				"equipmentAdded": ["Pavise"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+			    {
+              "name": "Skirmishers",
+				   "disables": "Pavise",
+              "pointsModifier": -4,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
             }
            ]
   },
@@ -17594,7 +17616,7 @@
           "type": "Infantry",
           "defence": 7,
           "cohesion": 6,
-          "pointsPerBase": 14,
+          "pointsPerBase": 13,
           "minBases": 3,
           "maxBases": 12,
           "baseEquipment": ["Pike"],
@@ -17742,7 +17764,7 @@
          {
           "id": "ordnance_burgundian_italian_mounted_crossbowmen",
           "name": "Italian Mounted Crossbowmen",
-          "description": "Italian Mounted Crossbowmen have light armour and light crossbow.",
+          "description": "Italian Mounted Crossbowmen have light armour and light crossbow. Evade. Inferior Fighters.",
           "category": "Mercenaries",
           "type": "Cavalry",
           "defence": 5,
@@ -17751,7 +17773,7 @@
           "minBases": 3,
           "maxBases": 8, 
           "baseEquipment": ["Light Armour","Light Crossbow"],
-          "specialRules": ["Open Order"],
+          "specialRules": ["Open Order","Inferior Fighters","Evade"],
            "optionalEquipment": []
         },
 		  {
