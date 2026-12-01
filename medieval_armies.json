@@ -18132,7 +18132,7 @@
            ]
         },
         {
-          "id": "medieval_bulgaria_spearmen_archers_cf",
+          "id": "medieval_byzantine_early_spearmen_archers_cf",
           "name": "Combined Formation Spearmen/Archers",
           "description": "Regular Spearmen have spear and shield. Shieldwall. They may have light armour (+2) and darts (+2). Up to half the figures exchange spear and shield for bow (free) to form a Combined Formation with the remaining Spearmen.",
     "category": "Infantry",      
@@ -18664,7 +18664,7 @@
       ]
     },
 
-"medieval_byzantine_early": {
+"medieval_byzantine_late": {
       "armyName": "Medieval Byzantine (Late) 1421 - 1453 AD",
   "armyValidation": [ 
  ],
@@ -18887,7 +18887,7 @@
            ]
         },
         {
-          "id": "medieval_bulgaria_spearmen_archers_cf",
+          "id": "medieval_byzantine_late_spearmen_archers_cf",
           "name": "Combined Formation Spearmen/Archers",
           "description": "Regular Spearmen have spear and shield. Shieldwall. They may have light armour (+2) and darts (+2). Up to half the figures exchange spear and shield for bow (free) to form a Combined Formation with the remaining Spearmen.",
     "category": "Infantry",      
