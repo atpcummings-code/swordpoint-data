@@ -18472,7 +18472,7 @@
           "id": "medieval_byzantine_early_latinikoi_infantry_mo",
           "name": "Mixed Order Latinikoi Infantry/Crossbowmen",
           "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4). Mixed Order with up to half teh units figures exchanging spear and shield for crossbow (+2)",
-    "category": "Infantry",      
+    "category": "Allies",      
 	"type": "Infantry",
           "minBases": 3,
           "maxBases": 12,
