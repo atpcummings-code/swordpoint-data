@@ -10849,7 +10849,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,"alliedArmyKeys": [ 
-{ "key": "medieval_bulgaria"},{ "key": "later_medieval_hungarian"} ,{ "key": "medieval_polish"},{ "key": "ottoman_turks_early"},{ "key": "ottoman_turks_late},{ "key": "medieval_serbia_mid"},{ "key": "medieval_serbia_late"}
+{ "key": "medieval_bulgaria"},{ "key": "later_medieval_hungarian"} ,{ "key": "medieval_polish"},{ "key": "ottoman_turks_early"},{ "key": "ottoman_turks_late"},{ "key": "medieval_serbia_mid"},{ "key": "medieval_serbia_late"}
 ],
           "maxAlliedArmiesAllowed": 1
         }
