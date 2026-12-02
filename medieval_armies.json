@@ -11245,7 +11245,7 @@
           {
           "id": "Allies",
           "name": "Allies",
-         "description": "The army may have from teh Turcoman or Korean lists",
+         "description": "The army may have from the Turcoman or Korean lists",
           "constraintType": "percentage",
           "min": 0,
           "max": 25,
@@ -15063,7 +15063,7 @@
         
           "id": "moghul_conquest_and_empire_conquest_zarbzan_cables",
           "name": "Zarbzan Cables",
-          "description": "Zarbzan positioned up to 6\" apartmay be joined together by cables at a cost of 15 points per link. The cables have teh effect of Stakes while troops are formed immedeiately behind them., and at other times act as Obstacles.",
+          "description": "Zarbzan positioned up to 6\" apartmay be joined together by cables at a cost of 15 points per link. The cables have the effect of Stakes while troops are formed immedeiately behind them., and at other times act as Obstacles.",
           "category": "Artillery",           
           "type": "Artillery",
           "defence": "-",
@@ -16058,7 +16058,7 @@
         
           "id": "moghul_conquest_and_empire_empire_zarbzan_cables",
           "name": "Zarbzan Cables",
-          "description": "Zarbzan positioned up to 160mm apartmay be joined together by cables at a cost of 15 points per link. The cables have teh effect of Stakes while troops are formed immedeiately behind them., and at other times act as Obstacles.",
+          "description": "Zarbzan positioned up to 160mm apartmay be joined together by cables at a cost of 15 points per link. The cables have the effect of Stakes while troops are formed immedeiately behind them., and at other times act as Obstacles.",
           "category": "Artillery",           
           "type": "Artillery",
           "defence": "-",
@@ -18493,7 +18493,7 @@
         {
           "id": "medieval_byzantine_early_latinikoi_infantry_mo",
           "name": "Mixed Order Latinikoi Infantry/Crossbowmen",
-          "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4). Mixed Order with up to half teh units figures exchanging spear and shield for crossbow (+2)",
+          "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4). Mixed Order with up to half the units figures exchanging spear and shield for crossbow (+2)",
     "category": "Allies",      
 	"type": "Infantry",
           "minBases": 3,
@@ -19248,7 +19248,7 @@
         {
           "id": "medieval_byzantine_late_latinikoi_infantry_mo",
           "name": "Mixed Order Latinikoi Infantry/Crossbowmen",
-          "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4). Mixed Order with up to half teh units figures exchanging spear and shield for crossbow (+2)",
+          "description": "Latinikoi Infantry have a spear and shield. May have light armour (+2) or heavy armour (+4). Mixed Order with up to half the units figures exchanging spear and shield for crossbow (+2)",
     "category": "Infantry",      
 	"type": "Infantry",
           "minBases": 3,
@@ -20558,7 +20558,7 @@
         {
           "id": "muslim_indian_tughluq_elephant",
           "name": "Elephant",
-          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on teh elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
+          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on the elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
           "category": "Elephants",
           "type": "Elephants",
           "minCountAllowed": 1,
@@ -20986,7 +20986,7 @@
         {
           "id": "muslim_indian_lodi_elephant",
           "name": "Elephant",
-          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on teh elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
+          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on the elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
           "category": "Elephants",
           "type": "Elephants",
           "minCountAllowed": 1,
@@ -20998,7 +20998,7 @@
               "targetProfile": ["Crewmen","Mahout"],
               "applyToAllUnits": true,
               "pointsModifier": 4,
-              "equipmentAdded": ["COmmander Joined"],
+              "equipmentAdded": ["Commander Joined"],
               "rulesAdded": [],
               "rulesRemoved": [],
               "defenceModifier": -1,
@@ -21429,7 +21429,7 @@
         {
           "id": "muslim_indian_bahmani_elephant",
           "name": "Elephant",
-          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on teh elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
+          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on the elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
           "category": "Elephants",
           "type": "Elephants",
           "minCountAllowed": 1,
