@@ -17254,7 +17254,7 @@
           
         {
           "id": "OrdnanceFoot",
-          "name": "OrdnanceFoot",
+          "name": "Ordnance Foot",
           "description": "",
           "constraintType": "percentage",
           "min": 50,
