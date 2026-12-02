@@ -20301,7 +20301,7 @@
           "name": "Infantry",
           "description": "May not take handgunners.",
           "constraintType": "percentage",
-          "min": 0,E
+          "min": 0,
           "max": 25
         },
           
