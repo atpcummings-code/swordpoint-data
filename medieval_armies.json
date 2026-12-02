@@ -20577,7 +20577,7 @@
               "targetProfile": ["Crewmen","Mahout"],
               "applyToAllUnits": true,
               "pointsModifier": 4,
-              "equipmentAdded": ["COmmander Joined"],
+              "equipmentAdded": ["Commander Joined"],
               "rulesAdded": [],
               "rulesRemoved": [],
               "defenceModifier": -1,
@@ -20604,7 +20604,7 @@
                 "D": 3,
                 "C": 4
               },
-              "pointsPerBase": 64,
+              "pointsPerBase": 60,
               "specialRules": [
                 "Terror"
               ]
