@@ -21911,7 +21911,7 @@
           "minBases": 3,
           "maxBases": 12,
           "baseEquipment": ["Javelins","Shield"],
-          "specialRules": ["Close Order"," Inferior Fighters"],
+          "specialRules": ["Close Order"," Inferior Fighters","Warband"],
            "optionalEquipment": [
              {
               "name": "Throwing Spear",
