@@ -20301,17 +20301,10 @@
           "name": "Infantry",
           "description": "May not take handgunners.",
           "constraintType": "percentage",
-          "min": 0,
+          "min": 0,E
           "max": 25
         },
-          {
-          "id": "Mercenaries",
-          "name": "Mercenaries",
-          "description": "",
-          "constraintType": "percentage",
-          "min": 0,
-          "max": 33
-        },
+          
           {
           "id": "Elephants",
           "name": "Elephants",
@@ -20324,7 +20317,7 @@
 			{
           "id": "Artillery",
           "name": "Artillery",
-              "description":"Up to oine rocket artillery base only",
+              "description":"Up to one rocket artillery base only",
           "constraintType": "count",
           "min": 0,
           "max": 1
