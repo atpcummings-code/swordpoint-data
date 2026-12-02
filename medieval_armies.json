@@ -21939,7 +21939,7 @@
           "id": "ottoman_turks_early_scouts",
           "name": "Scouts",
           "description": "Scouts have javelins or bow. Inferior Fighters. Skirmishers. May have shield (+1).",
-          "category": "Infantry",
+          "category": "Vassals",
           "type": "Infantry",
           "defence": 6,
           "cohesion": 6,
