@@ -21716,6 +21716,7 @@
           "defence": 6,
           "cohesion": 7,
           "pointsPerBase": 18,
+			 "minCountAllowed": 1,
           "minBases": 3,
           "maxBases": 8, 
           "baseEquipment": ["Bow"],
@@ -21760,6 +21761,7 @@
           "defence": 6,
           "cohesion": 6,
           "pointsPerBase": 18,
+			 "minCountAllowed": 1,
           "minBases": 2,
           "maxBases": 6, 
           "baseEquipment": ["Bow"],
@@ -21995,3 +21997,4 @@
 	  
   }
 }
+ads
