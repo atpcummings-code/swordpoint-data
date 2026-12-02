@@ -22015,8 +22015,8 @@
           "max": 40
         },
           {
-          "id": "Vassal",
-          "name": "Infantry",
+          "id": "Vassals",
+          "name": "Vassals",
           "description": "",
           "constraintType": "percentage",
           "min": 0,
