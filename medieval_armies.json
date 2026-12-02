@@ -21128,6 +21128,448 @@
 ]
     },
 
+"muslim_indian_bahmani": {
+      "armyName": "Muslim Indian Bahmani Sultanate 1345 - 1527 AD",
+"armyValidation": [
+
+],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry ",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 25,
+          "max": 100
+        },
+          
+        {
+          "id": "Infantry",
+          "name": "Infantry",
+          "description": "May have up to two units of handgunners.",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        },
+          
+          {
+          "id": "Elephants",
+          "name": "Elephants",
+            "description": "There must be at least one elephant in the army.",
+          "constraintType": "pointsRatio",
+          "pointsThreshold": 250,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        },
+			{
+          "id": "Artillery",
+          "name": "Artillery",
+              "description":"Up to one rocket artillery base only",
+      "constraintType": "pointsRatio",
+          "pointsThreshold": 500,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        }       
+        
+      ],
+      "units": [
+        {
+          "id": "muslim_indian_bahmani_general",
+          "name": "General",
+          "description": "May be mounted on a horse or elephant.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": []
+
+        },
+        {
+          "id": "muslim_indian_bahmani_commander",
+          "name": "Commander",
+          "description": "May be mounted on a horse or elephant.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "muslim_indian_bahmani_elite_cavalry",
+          "name": "Elite Cavalry",
+          "description": "Elite Cavalry have light armour, spear and shield. Used to Elephants. Superior Fighters. May have cloth barding or barding (+1) and heavy armour (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 23,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Light Armour","Spear", "Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Used to Elephants"],
+           "optionalEquipment": [
+             {
+              "name": "Cloth Barding",
+              "disables": "Barding",
+               "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "Barding",
+              "disables": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             }
+           ]
+        },
+        {
+          "id": "muslim_indian_bahmani_hindu_cavalry",
+          "name": "Hindu Cavalry",
+          "description": "Hindu Cavalry have a shield. Used to Elephants. They may have light armour (+1) and a spear (+1) or javelins (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 17,
+           
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Shield"],
+          "specialRules": ["Open Order","Used to Elephants"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Light Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             },
+             {
+              "name": "Spear",
+               "disables": "Javelins",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             },
+             {
+              "name": "Javelins",
+               "disables": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Javelins"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             }
+           ]
+        },
+         {
+          "id": "muslim_indian_bahmani_muslim_cavalry",
+          "name": "Muslim Cavalry",
+          "description": "Muslim Cavalry have light armour, spear and shield. Used to Elephants.",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 7,
+          "pointsPerBase": 19,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Light Armour","Spear", "Shield"],
+          "specialRules": ["Open Order","Used to Elephants"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "muslim_indian_bahmani_hindu_archers",
+          "name": "Hindu Archers",
+          "description": "Hindu Archers have a bow. Open Order. Inferior Fighters. ",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 8,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"," Inferior Fighters"],
+           "optionalEquipment": [
+             
+           ]
+        },
+        {
+          "id": "muslim_indian_bahmani_hindu_spearmen",
+          "name": "Hindu Spearmen",
+          "description": "Hindu Spearmen have a spear and shield. Open Order. May have throwing spear (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 9,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Throwing Spear",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+         {
+          "id": "muslim_indian_bahmani_muslim_infantry",
+          "name": "Muslim Infantry",
+          "description": "Muslim Infantry have javelins and shield. Open Order. May have throwing spear (+2) or may exchange javelins for bow (free).. May be fielded as Skirmishers at a cost of seven points per base with either bow or javelins, but not throwing spear.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 11,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Javelins","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Throwing Spear",
+               "disables": "Bow",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Bow",
+               "disables": "Throwing Spear",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": ["Javelins"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Skirmishers",
+               "disables": "Throwing Spear",
+              "pointsModifier": -4,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "muslim_indian_bahmani_handgunners",
+          "name": "Handgunners",
+          "description": "Handgunners have a handgun. Open Order. ",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 76,
+          "cohesion": 6,
+          "pointsPerBase": 11,
+          "maxCountAllowed": 2,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Handgun"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "muslim_indian_bahmani_elephant",
+          "name": "Elephant",
+          "description": "Mahouts have light armour. The two crew have heavy armour and javelins. May exchange javelins for bow (free). The crew ride on teh elephants back during this period.  Crew and Elephant are Superior Fighters. If a Commander joins an elephnat then they may reduce theDefence value of both Mahout and crew by 1 (+4).",
+          "category": "Elephants",
+          "type": "Elephants",
+          "minCountAllowed": 1,
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "Commander Rides Elephant",
+              "targetProfile": ["Crewmen","Mahout"],
+              "applyToAllUnits": true,
+              "pointsModifier": 4,
+              "equipmentAdded": ["Commander Joined"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "Crossbow",
+              "applyToAllUnits": true,
+              "pointsModifier": 0,
+              "targetProfile": "Crewmen",
+              "equipmentAdded": ["Crossbow"],
+              "equipmentRemoved": ["Javelins"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+
+          ],
+          "subProfiles": [
+            {
+              "name": "Elephant",
+              "stats": {
+                "D": 3,
+                "C": 4
+              },
+              "pointsPerBase": 64,
+              "specialRules": [
+                "Terror"
+              ]
+            },
+            {
+              "name": "Crewmen",
+              "stats": {
+                "D": 4,
+                "C": 7
+              },
+              "pointsPerBase": 0
+            },
+            {
+              "name": "Mahout",
+              "stats": {
+                "D": 5,
+                "C": 7
+              },
+              "pointsPerBase": 0
+            }
+          ]
+        },
+       
+        {
+        
+          "id": "muslim_indian_bahmani_rocket_artillery",
+          "name": "Rocket Artillery",
+          "description": "Rocket Artillery and two crew. Up to three additional crew may be purchased (+5 each).",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "1 Extra Crew",
+              "disables": [
+                "2 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 5,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "1 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "2 Extra Crew",
+              "disables": [
+                "1 Extra Crew","3 Extra Crew"
+              ],
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "2 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+			  {
+              "name": "3 Extra Crew",
+              "disables": [
+                "1 Extra Crew","2 Extra Crew"
+              ],
+              "pointsModifier": 15,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "3 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Rocket Artillery",
+              "stats": {},
+              "pointsPerBase": 30,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 7
+              },
+              "pointsPerBase": 0
+             }
+      ]
+    }
+]
+    },
 	  
 	  
 
