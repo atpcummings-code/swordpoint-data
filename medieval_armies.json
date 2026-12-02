@@ -21570,6 +21570,422 @@
     }
 ]
     },
+
+"ottoman_turks_early": {
+      "armyName": "Ottoman Turks (Early Army) 1281 - 1526 AD",
+"armyValidation": [
+
+],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 8
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry ",
+          "description": "Up to one unit of feudal horse per 400 points. Must take at least one unit each of horse archers and regular cavalry.",
+          "constraintType": "percentage",
+          "min": 50,
+          "max": 100
+        },
+          
+        {
+          "id": "Infantry",
+          "name": "Infantry",
+          "description": "Tribal Infantry is restricted to une unit per 400 points.",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        },
+          {
+          "id": "Vassal",
+          "name": "Infantry",
+          "description": "Tribal Infantry is restricted to une unit per 400 points.",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 5
+        },
+          {
+          "id": "Allies",
+          "name": "Allies",
+         "description": "The army may have allies from the Medieval Byzantine (Early and Late) lists.",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 25,
+          "alliedArmyKeys": [ { "key": "medieval_byzantine_early"},{ "key": "medieval_byzantine_late"} ],
+          "maxAlliedArmiesAllowed": 1
+        }
+          
+               
+        
+      ],
+      "units": [
+        {
+          "id": "ottoman_turks_early_padishah",
+          "name": "Padishah",
+          "description": "",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "excludesUnits": ["ottoman_turks_early_general"],
+          "attacks": "+2",
+          "cohesion": 10,
+          "pointsPerBase": 50,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": []
+
+        },
+        {
+          "id": "ottoman_turks_early_general",
+          "name": "General",
+          "description": "May ride a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "excludesUnits": ["ottoman_turks_early_padishah"],
+          "attacks": "+3",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": []
+
+        },
+        {
+          "id": "ottoman_turks_early_noble",
+          "name": "Noble",
+          "description": "May ride a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "ottoman_turks_early_feudal_horse",
+          "name": "Feudal Horse",
+          "description": "Feudal Horse have a bow, spear and shield. Superior Shooters. May have light armour (+1) or hevy armour (+2).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 8,
+          "maxUnitsPerPoints": { "points": 400, "maxUnits": 1, "rounding": "ceil" },
+          "pointsPerBase": 23,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Bow","Spear", "Shield"],
+          "specialRules": ["Open Order","Superior Fighters"],
+           "optionalEquipment": [
+            {
+              "name": "Light Armour",
+              "disables": "Heavy Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             },
+             {
+              "name": "Heavy Armour",
+               "disables": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2
+             }
+           ]
+        },
+        {
+          "id": "ottoman_turks_early_regular_cavalry",
+          "name": "Regular Cavalry",
+          "description": "Regular Cavalry have a bow. Evade. May have light armour (+1), spear (+2) and Shield (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 18,
+          "minBases": 3,
+          "maxBases": 8, 
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order","Evade"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Light Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             },
+             {
+              "name": "Spear",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             },
+             {
+              "name": "Shield",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             }
+           ]
+        },
+         {
+          "id": "ottoman_turks_early_horse_archers",
+          "name": "Horse Archers",
+          "description": "Horse Archers have a bow. Inferior Fighters. Skirmishers. Nomad Cavalry. May have shield (+1).",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 18,
+          "minBases": 2,
+          "maxBases": 6, 
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Skirmishers","Nomad Cavalry","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Shield",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             }
+           ]
+        },
+        {
+          "id": "ottoman_turks_early_infantry",
+          "name": "Infantry",
+          "description": "Infantry are Inferior Fighters. May have shield (+2) and spear (free) or halberd (+2). May take Tethered Camels (+1) and may have Stakes (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 5,
+          "pointsPerBase": 8,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": [],
+          "specialRules": ["Close Order","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Spear",
+               "disables": "Halberd",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Halberd",
+               "disables": "Spear",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Shield",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             },
+             {
+              "name": "Tethered Camels",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Tethered Camels"],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             },
+             {
+              "name": "Stakes",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Stakes"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             }
+           ]
+        },
+        {
+          "id": "ottoman_turks_early_archers",
+          "name": "Archers",
+          "description": "Archers have a bow. Open Order. Inferior Fighters.  May be fielded as Skirmishbers at a cost of four points per base. May have shield (+2). Non Skirmishers may take Tethered Camels (+1) and may have Stakes (+2). 0-1 unit may upgrade to handgun (+2) but may not have shield.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 5,
+          "pointsPerBase": 6,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"," Inferior Fighters"],
+           "optionalEquipment": [
+              {
+              "name": "Tethered Camels",
+                "disables": "Skirmishers",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Tethered Camels"],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             },
+             {
+              "name": "Stakes",
+               "disables": "Skirmishers",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Stakes"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             },
+             {
+              "name": "Shield",
+               "disables": "Handgun",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             },
+             {
+              "name": "Handgun",
+               "disables": "Shield",
+              "pointsModifier": 2,
+               "maxUnits": 1,
+				"equipmentAdded": ["Handgun"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier":0
+             },
+             {
+              "name": "Skirmishers",
+               "disables":["Tethered Camels","Stakes"],
+              "pointsModifier": -4,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0
+             }
+           ]
+        },        
+         {
+          "id": "ottoman_turks_early_tribal_infantry",
+          "name": "Tribal Infantry",
+          "description": "Tribal Infantry have javelins and shield. Inferior Fighters. Warband.  May have throwing spear (+2).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 11,
+          "maxUnitsPerPoints": { "points": 400, "maxUnits": 1, "rounding": "ceil" },
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Javelins","Shield"],
+          "specialRules": ["Close Order"," Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Throwing Spear",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Throwing Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+ {
+          "id": "ottoman_turks_early_scouts",
+          "name": "Scouts",
+          "description": "Scouts have javelins or bow. Inferior Fighters. Skirmishers. May have shield (+1).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 11,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": [],
+          "specialRules": ["Skirmishers"," Inferior Fighters"],
+           "optionalEquipment": [
+                 {
+              "name": "Shield",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1
+             },
+               {
+              "name": "Bow",
+                 "disables": "Javelins",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             },
+               {
+              "name": "Javelins",
+                 "disables": "Bow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Javelins"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0
+             }
+           ]
+        },
+
+        
+       
+]
+    },
+
 	  
 	  
 
