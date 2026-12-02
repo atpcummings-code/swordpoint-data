@@ -21602,8 +21602,8 @@
           "max": 50
         },
           {
-          "id": "Vassal",
-          "name": "Infantry",
+          "id": "Vassals",
+          "name": "Vassals",
           "description": "Tribal Infantry is restricted to une unit per 400 points.",
           "constraintType": "percentage",
           "min": 0,
