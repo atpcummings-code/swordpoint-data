@@ -22847,8 +22847,8 @@
         },
         {
           "id": "ottoman_turks_later_tartars",
-          "name": "Balkan Horse Archers",
-          "description": "Horse Archers have a bow. Skirmishers. Nomad Cavalry.  May instead form in Open Order with light armour, Evade, at a cost of 18 points per base. May have shield (+1). and spear (+2).",
+          "name": "Tartars",
+          "description": "Tartars have a bow. Skirmishers. Nomad Cavalry.  May instead form in Open Order with light armour, Evade, at a cost of 18 points per base. May have shield (+1). and spear (+2).",
           "category": "Vassals",
           "type": "Cavalry",
           "defence": 6,
