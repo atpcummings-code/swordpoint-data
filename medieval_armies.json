@@ -22618,7 +22618,7 @@
         {
          "id": "ottoman_turks_later_wagons",
           "name": "Wagons",
-          "description": "Wagons form a Wagon Tabor. There is one base of defenders (Open Order) per wagon in the Tabor. D",
+          "description": "Wagons form a Wagon Tabor. There is one base of defenders (Open Order) per wagon in the Tabor.",
           "category": "GuardsJanissariesArtillery",
           "type": "Wagons",
           "minBases": 0,
@@ -22649,14 +22649,7 @@
               ]
             }
           ],
-          "optionalEquipment": [
-            {
-              "name": "Crossbow",
-              "pointsPerBase": 2,
-              "targetProfile": "Defenders",
-              "equipmentAdded": [
-                "Crossbow"
-              ],
+          "optionalEquipment": [],
               "equipmentRemoved": []
             }
           ]
