@@ -21879,24 +21879,12 @@
              },
              {
               "name": "Shield",
-               "disables": "Handgun",
               "pointsModifier": 2,
 				"equipmentAdded": ["Shield"],
                "equipmentRemoved": [],
               "rulesAdded": [],
               "rulesRemoved": [],
               "defenceModifier": -1
-             },
-             {
-              "name": "Handgun",
-               "disables": "Shield",
-              "pointsModifier": 2,
-               "maxUnits": 1,
-				"equipmentAdded": ["Handgun"],
-               "equipmentRemoved": ["Bow"],
-              "rulesAdded": [],
-              "rulesRemoved": [],
-              "defenceModifier":0
              },
              {
               "name": "Skirmishers",
