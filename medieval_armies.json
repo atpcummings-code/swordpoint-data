@@ -22482,6 +22482,7 @@
              },
              {
               "name": "Bow & Halberd",
+				 "disables": ["Bow","Halberd"],
               "pointsModifier": 4,
 				"equipmentAdded": ["Halberd","Bow"],
                "equipmentRemoved": [],
