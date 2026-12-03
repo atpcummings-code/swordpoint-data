@@ -21575,7 +21575,7 @@
     },
 
 "ottoman_turks_early": {
-      "armyName": "Ottoman Turks (Early Army) 1281 - 1526 AD",
+      "armyName": "Ottoman Turks (Early Army) 1281 - 1350 AD",
 "armyValidation": [
 
 ],
@@ -21619,7 +21619,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,
-          "alliedArmyKeys": [ { "key": "medieval_byzantine_early"},{ "key": "medieval_byzantine_late"} ],
+          "alliedArmyKeys": [ { "key": "medieval_byzantine_early"} ],
           "maxAlliedArmiesAllowed": 1
         }
           
@@ -21980,7 +21980,7 @@
     },
 
 "ottoman_turks_later": {
-      "armyName": "Ottoman Turks (Later Army) 1281 - 1526 AD",
+      "armyName": "Ottoman Turks (Later Army) 1351 - 1526 AD",
 "armyValidation": [
 
 ],
