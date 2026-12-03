@@ -21681,7 +21681,7 @@
           "type": "Cavalry",
           "defence": 5,
           "cohesion": 8,
-          "maxUnitsPerPoints": { "points": 400, "maxUnits": 1, "rounding": "ceil" },
+          "maxUnitsPerPoints": { "points": 400, "maxUnits": 1, "rounding": "floor" },
           "pointsPerBase": 23,
           "minBases": 3,
           "maxBases": 8, 
@@ -21713,7 +21713,7 @@
         {
           "id": "ottoman_turks_early_regular_cavalry",
           "name": "Regular Cavalry",
-          "description": "Regular Cavalry have a bow. Evade. May have light armour (+1), spear (+2) and Shield (+1).",
+          "description": "Regular Cavalry have a bow. Evade. May have light armour (+1), spear (+1) and Shield (+1).",
           "category": "Cavalry",
           "type": "Cavalry",
           "defence": 6,
@@ -21737,7 +21737,7 @@
              },
              {
               "name": "Spear",
-              "pointsModifier": 2,
+              "pointsModifier": 1,
 				"equipmentAdded": ["Spear"],
                "equipmentRemoved": [],
               "rulesAdded": [],
@@ -22140,7 +22140,7 @@
         {
           "id": "ottoman_turks_later_regular_cavalry",
           "name": "Regular Cavalry",
-          "description": "Regular Cavalry have a bow. Evade. May have light armour (+1), spear (+2) and Shield (+1).",
+          "description": "Regular Cavalry have a bow. Evade. May have light armour (+1), spear (+1) and Shield (+1).",
           "category": "Cavalry",
           "type": "Cavalry",
           "defence": 6,
@@ -22163,7 +22163,7 @@
              },
              {
               "name": "Spear",
-              "pointsModifier": 2,
+              "pointsModifier": 1,
 				"equipmentAdded": ["Spear"],
                "equipmentRemoved": [],
               "rulesAdded": [],
@@ -22640,21 +22640,22 @@
             {
               "name": "Defenders",
               "stats": {
-                "D": 4,
-                "C": 7
+                "D": 5,
+                "C": 8
               },
-              "pointsPerBase": 18,
+              "pointsPerBase": 27,
               "baseEquipment": [
                 "Halberd",
                 "Crossbow"
               ],
               "specialRules": [
-                "Inferior Fighters"
+                "Close Order","Superior Fighters"
               ]
             }
           ],
           "optionalEquipment": [],
-              "equipmentRemoved": []
+             
+		"equipmentRemoved": []
             },
         {
           "id": "ottoman_turks_later_serbian_knights",
@@ -22816,7 +22817,7 @@
         {
           "id": "ottoman_turks_later_balkan_horse_archers",
           "name": "Balkan Horse Archers",
-          "description": "Horse Archers have a bow. Inferior Fighters. Skirmishers. Nomad Cavalry. May have shield (+1). and spear (+2).",
+          "description": "Horse Archers have a bow. Inferior Fighters. Skirmishers. Nomad Cavalry. May have shield (+1). and spear (+1).",
           "category": "Vassals",
           "type": "Cavalry",
           "defence": 6,
@@ -22839,7 +22840,7 @@
              },
              {
               "name": "Spear",
-              "pointsModifier": 2,
+              "pointsModifier": 1,
 				"equipmentAdded": ["Spear"],
                "equipmentRemoved": [],
               "rulesAdded": [],
@@ -22851,7 +22852,7 @@
         {
           "id": "ottoman_turks_later_tartars",
           "name": "Tartars",
-          "description": "Tartars have a bow. Skirmishers. Nomad Cavalry.  May instead form in Open Order with light armour, Evade, at a cost of 18 points per base. May have shield (+1). and spear (+2).",
+          "description": "Tartars have a bow. Skirmishers. Nomad Cavalry.  May instead form in Open Order with light armour, Evade, at a cost of 18 points per base. May have shield (+1). and spear (+1).",
           "category": "Vassals",
           "type": "Cavalry",
           "defence": 6,
@@ -22874,7 +22875,7 @@
              },
              {
               "name": "Spear",
-              "pointsModifier": 2,
+              "pointsModifier": 1,
 				"equipmentAdded": ["Spear"],
                "equipmentRemoved": [],
               "rulesAdded": [],
