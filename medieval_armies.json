@@ -11596,7 +11596,8 @@
 	  "combinedFormation": 
 		[
 { "label": "25%", "disableSubProfiles": ["Archers","Spearmen/Archers (Front Row)"]},		
-{ "label": "50%", "disableSubProfiles": ["Spearmen/Archers (Front Row)","Spearmen/Archers (Rear Row)" ]}
+{ "label": "50%", "disableSubProfiles": ["Spearmen/Archers (Front Row)","Spearmen/Archers (Rear Row)" ]},
+{ "label": "75%", "disableSubProfiles": ["Spearmen","Spearmen/Archers (Rear Row)" ]}
 		],
           "subProfiles": [
              {
@@ -11685,7 +11686,8 @@
 	  "combinedFormation": 
 		[
 { "label": "25%", "disableSubProfiles": ["Archers","Halberdiers/Archers (Front Row)"]},		
-{ "label": "50%", "disableSubProfiles": ["Halberdiers/Archers (Front Row)","Halberdiers/Archers (Rear Row)" ]}
+{ "label": "50%", "disableSubProfiles": ["Halberdiers/Archers (Front Row)","Halberdiers/Archers (Rear Row)" ]},
+{ "label": "75%", "disableSubProfiles": ["Halberdiers","Halberdiers/Archers (Rear Row)" ]}
 		],
           "subProfiles": [
              {
