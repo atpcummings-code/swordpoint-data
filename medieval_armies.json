@@ -17466,7 +17466,7 @@
           "cohesion": 8,
           "pointsPerBase": 31,
           "minBases": 3,
-          "maxBases": 11,
+          "maxBases": 6,
           "baseEquipment": ["Full Plate Armour","Double-handed Weapon"],
           "specialRules": ["Close Order","Superior Fighters","Riding Horses"]            
 },
@@ -17477,8 +17477,9 @@
           "cohesion": 7,
           "pointsPerBase": 19,
           "minBases": 3,
-          "maxBases": 6,
-"maxPercentage": 50,
+          "maxBases": 8,
+				"minPercentage": 50,
+"maxPercentage": 67,
           "baseEquipment": ["Partial Plate Armour","Halberd"],
           "specialRules": ["Close Order","Riding Horses"]
             }
@@ -18198,7 +18199,7 @@
 		"maxBases": 6,
               "defence": 7,
               "cohesion": 6,
-              "pointsPerBase": 16,
+              "pointsPerBase": 14,
 		      "compareWithSubProfile": { "name": "Spearmen", "expression": "lessThanOrEqual", "ratio": 1 },
           "baseEquipment": ["Bow"],
           "specialRules": ["Close Order"]
@@ -20068,7 +20069,7 @@
                 "Light Armour",
                 "Halberd"
               ],
-              "specialRules": [
+              "specialRules": ["Close Order"
                
               ]
             }
@@ -20718,7 +20719,7 @@
         {
           "id": "Cavalry",
           "name": "Cavalry ",
-          "description": "",
+          "description": "A maximum of one unit each of elite cavalry and hindu cavalry may be used.",
           "constraintType": "percentage",
           "min": 25,
           "max": 75
@@ -20840,7 +20841,7 @@
           "defence": 5,
           "cohesion": 7,
           "pointsPerBase": 17,
-           
+           "maxCountAllowed": 1,
           "minBases": 3,
           "maxBases": 8, 
           "baseEquipment": ["Shield"],
