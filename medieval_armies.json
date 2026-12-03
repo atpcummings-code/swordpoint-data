@@ -23490,7 +23490,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,
-          "alliedArmyKeys": [ {"key": "arab_caliphate_fatimid_caliphate", "supplement":"dark_ages_armies"} ],
+          "alliedArmyKeys": [ {"key": "arab_caliphate_fatimid_caliphate", "supplement":"dark_age_armies"} ],
           "maxAlliedArmiesAllowed": 1
         }
         
@@ -24027,7 +24027,7 @@
           "constraintType": "percentage",
           "min": 0,
           "max": 25,
-          "alliedArmyKeys": [ {"key": "arab_caliphate_fatimid_caliphate", "supplement":"dark_ages_armies"},{"key": "kingdom_of_cilicia"} ],
+          "alliedArmyKeys": [ {"key": "arab_caliphate_fatimid_caliphate", "supplement":"dark_age_armies"},{"key": "kingdom_of_cilicia"} ],
           "maxAlliedArmiesAllowed": 1
         }
         
