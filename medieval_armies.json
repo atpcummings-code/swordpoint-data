@@ -24555,7 +24555,7 @@
       "units": [
         {
           "id": "holy_roman_empire_clerical_general",
-          "name": "General",
+          "name": "Clerical General",
            "description": "Rides a horse. Any unit led by a the Celrical General may re-roll failed cohesion tests.",
           "category": "Commanders",
           "type": "General",
