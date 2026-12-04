@@ -26961,6 +26961,527 @@
         
       ]
     },
+
+"ordensstaat_early_army": {
+      "armyName": "Ordensstaat - Early Army 1211 - 1400 AD",
+  "armyValidation": [ 
+
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "OrderTroops",
+          "name": "Order Troops",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        },
+        {
+          "id": "Crusaders",
+          "name": "Crusaders",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 75
+        },
+        {
+          "id": "VassalsAndColonists",
+          "name": "Vassals and Colonists",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        }
+          
+        
+      ],
+      "units": [
+        {
+          "id": "ordensstaat_early_army_general",
+          "name": "General",
+           "description": "May ride a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "excludesUnits": ["ordensstaat_early_army_hochmeister"],
+          "attacks": "+3",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "ordensstaat_early_army_hochmeister",
+          "name": "Hochmeister",
+           "description": "May ride a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 10,
+          "pointsPerBase": 50,
+          "excludesUnits": ["ordensstaat_early_army_general"],
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "ordensstaat_early_army_commander",
+          "name": "Commander",
+          "description": "May ride a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "ordensstaat_early_army_mounted_brother_knights",
+          "name": "Mounted Brother Knights",
+          "description": "Mounted Brother Knights have heavy armour or partial plate armour, lance and shield. Superior Fighters. Shock Cavalry, Stubborn. Veteran. May have cloth barding (+1). Brother Knights may re-roll any failed cohesion test.",
+          "category": "OrderTroops",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 8,
+          "pointsPerBase": 31,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry","Stubborn","Veteran"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Heavy Armour",
+               "disables": "Partial Plate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour",
+               "disables": "Heavy Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+{
+          "id": "ordensstaat_early_army_dismounted_brother_knights",
+          "name": "Dismounted Brother Knights",
+          "description": "Dismounted Brother Knights have heavy armour. Superior Fighters. Stubborn. Veteran. They may have shield (+2). They may have a spear (free) or double handed weapon (+2). May have double handed weapon (+2). Brother Knights may re-roll any failed cohesion test.",
+          "category": "OrderTroops",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 8,
+          "pointsPerBase": 28,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Heavy Armour"],
+          "specialRules": ["Close Order","Superior Fighters","Stubborn","Veteran"],
+           "optionalEquipment": [
+             {
+              "name": "Double Handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Double Handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Shield",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "ordensstaat_early_army_turcopoloes",
+          "name": "Turcopoles",
+          "description": "Turcopoles have light armour, spear and shield. They may have heavy armour (+1) or exchange spear and shield for light crossbow (-1).",
+          "category": "OrderTroops",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 6,
+          "pointsPerBase": 17,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield","Light Armour","Spear"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+            {
+              "name": "Heavy Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light Crossbow",
+              "pointsModifier": -1,
+				"equipmentAdded": ["Light Crossbow"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+
+
+        {
+          "id": "ordensstaat_early_army_spearmen",
+          "name": "Spearmen",
+          "description": "Spearmen have light armour, spear and shield. They may have heavy armour (+2).",
+          "category": "OrderTroops",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear","Light Armour"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Stubborn",
+              "pointsModifier": 2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stubborn"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "ordensstaat_early_army_crossbowmen",
+          "name": "Crossbowmen",
+          "description": "Crossbowmen have light armour and a crossbow. Open Order. They may have heavy army (+2).",
+          "category": "OrderTroops",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Light Armour","Crossbow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Heavy Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": ["Light Armour"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "ordensstaat_early_army_mounted_crusaders",
+          "name": "Mounted Crusaders",
+          "description": "Mounted Crusaders have heavy armour, lance and shield. Superior Fighters. Shock Cavalry. Impetuous. They may have cloth barding (+1).",
+          "category": "Crusaders",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 7,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Heavy Armour","Lance","Shield"],
+          "specialRules": ["Close Order","Superior Fighters","Shock Cavalry","Impetuous"],
+           "optionalEquipment": [
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "ordensstaat_early_army_dismounted_crusaders",
+          "name": "Dismounted Crusaders",
+          "description": "Disounted Crusaders have heavy armour. Superior Fighters. Impetuous. They may have shield (+2). They may have cspear (free) or double handed weapon (+2).",
+          "category": "Crusaders",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 7,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Heavy Armour"],
+          "specialRules": ["Close Order","Superior Fighters","Impetuous"],
+           "optionalEquipment": [
+            {
+              "name": "Double Handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Double Handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Shield",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Shield"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "ordensstaat_early_army_mounted_sergeants",
+          "name": "Mounted Sergeants",
+          "description": "Mounted Sergeants have light armour, speear and shield.",
+          "category": "Crusaders",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 6,
+          "pointsPerBase": 17,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour","Spear","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "ordensstaat_early_army_sergeants",
+          "name": "Sergeants",
+          "description": "Sergeants have light armour, speear and shield.",
+          "category": "Crusaders",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 6,
+          "pointsPerBase": 17,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Light Armour","Spear","Shield"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": []
+        },
+{
+          "id": "ordensstaat_early_army_archers",
+          "name": "Archers",
+          "description": "Archers have a bow. Open Order.",
+          "category": "Crusaders",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 9,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+{
+          "id": "ordensstaat_early_army_crossbowmen",
+          "name": "Crossbowmen",
+          "description": "Crossbowmen have light amrour and crossbow. Open Order.",
+          "category": "Crusaders",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Crossbow","Light Armour"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": []
+        },
+       
+        {
+          "id": "ordensstaat_early_army_native_foot",
+          "name": "Native Foot",
+          "description": "Native Foot have throwing spear and shield. Open Order. Levies.",
+          "category": "VassalsAndColonists",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 9,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Throwing Spear"],
+          "specialRules": ["Open Order","Levies"],
+           "optionalEquipment": []
+        },
+{
+          "id": "ordensstaat_early_army_native_archers",
+          "name": "Native Archers",
+          "description": "Native Archers have a bow. Open Order. Levies.",
+          "category": "VassalsAndColonists",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 8,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order","Levies"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "ordensstaat_early_army_native_cavalry",
+          "name": "Native Cavalry",
+          "description": "Native Cavalry have spear and shield. Inferior Fighters. Evade. Open Order. Levies. May exchange spear and shield for bow (-1).",
+          "category": "VassalsAndColonists",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 6,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Spear","Shield"],
+          "specialRules": ["Open Order","Levies","Inferior Fighters","Evade"],
+           "optionalEquipment": [
+             {
+              "name": "Bow",
+              "pointsModifier": -1,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "ordensstaat_early_army_colonists",
+          "name": "Colonists",
+          "description": "Colonists a spear and shield. Close Order. Warband.",
+          "category": "VassalsAndColonists",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 5,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Close Order","Warband"],
+           "optionalEquipment": []
+        },
+        {
+          "id": "ordensstaat_early_army_colonist_archers",
+          "name": "Colonist Archers",
+          "description": "Colonist Archers have a bow. Open Order. They may be fiedled as Skirmishers at a cost of five points per base.",
+          "category": "VassalsAndColonists",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 5,
+          "pointsPerBase": 8,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Skirmishers",
+              "pointsModifier": -3,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        }
+        
+      ]
+    },
+
+
+
+
 	  
 
 	  
