@@ -25122,7 +25122,1226 @@
       ]
     },
 	  
+"holy_roman_empire_communal": {
+      "armyName": "Holy Roman Empire - Communal 1138 - 1440 AD",
+  "armyValidation": [ 
 
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "KnightsAndRetainers",
+          "name": "Knights and Retainers",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        },
+        {
+          "id": "Militia",
+          "name": "Militia",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 33,
+          "max": 100
+        },
+        {
+          "id": "Mercenaries",
+          "name": "Mercenaries",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 33,
+          "max": 100
+        }
+          
+        
+      ],
+      "units": [
+        {
+          "id": "holy_roman_empire_communal_general",
+          "name": "Communal General",
+           "description": "Rides a horse. Any unit led by a the Celrical General may re-roll failed cohesion tests.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        
+        {
+          "id": "holy_roman_empire_communal_captain",
+          "name": "Captain",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "holy_roman_empire_communal_clerical_captain",
+          "name": "Clerical Captain",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+1",
+          "cohesion": "+2",
+          "pointsPerBase": 15,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "holy_roman_empire_communal_mounted_knights",
+          "name": "Mounted Knights",
+          "description": "Knights have heavy armour or partial plate armour and shield. Superior Fighters. May have spear (+1). May have lance (+5), and cloth barding(+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 8,
+          "pointsPerBase": 23,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Massed Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Lance",
+              "pointsModifier": 5,
+				"equipmentAdded": ["Lance"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Shock Cavalry"],
+              "rulesRemoved": ["Massed Cavalry"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+               "disables": "Partial Plate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour",
+               "disables": "Heavy Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_communal_mounted_ministerialen",
+          "name": "Mounted Ministerialen",
+          "description": "Mounted Ministerialen have light armour and shield. They may have spear (+1), and may exchange shield for light crossbow (free).",
+          "category": "KnightsAndRetainers",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 6,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield","Light Armour"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light crossbow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Light crossbow"],
+               "equipmentRemoved": ["Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+ 
+{
+          "id": "holy_roman_empire_communal_mounted_knights_ministerialen_cf",
+          "name": "Combined Formation Mounted Knights/Ministerialen",
+          "description": "Knights have heavy armour or partial plate armour and shield. Superior Fighters. May have spear (+1). May have lance (+5), and cloth barding(+1). Mounted Ministerialen have light armour and shield. They may have spear (+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Cavalry",
+          "minBases": 3,
+          "maxBases": 8,
+          "subProfiles": [
+            {
+              "name": "Knights",
+              "defence": 5,
+              "cohesion": 8,
+              "pointsPerBase": 23,
+              "minBases": 3,
+              "maxBases": 4,
+              "baseEquipment": ["Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Massed Cavalry"]
+            },
+            {
+              "name": "Ministerialen",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 6,
+              "pointsPerBase": 16,
+              "minBases": 2,
+              "maxBases": 6,
+		"minPercentage": 50,
+              "maxPercentage": 67,
+              "baseEquipment": ["Shield","Light Armour"],
+          "specialRules": ["Open Order"]
+            }
+            
+            ],
+"optionalEquipment": [
+          {
+              "name": "Spear (Ministerialen)",
+		"targetProfile": "Ministerialen",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+{
+              "name": "Spear (Knights)",
+		"targetProfile": "Knights",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Lance (Knights)",
+		"targetProfile": "Knights",
+              "pointsModifier": 5,
+		"equipmentAdded": ["Lance"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Shock Cavalry"],
+              "rulesRemoved": ["Massed Cavalry"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour (Knights)",
+		"targetProfile": "Knights",
+               "disables": "Partial Plate Armour (Knights)",
+              "pointsModifier": 0,
+		"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour (Knights)",
+		"targetProfile": "Knights (Knights)",
+               "disables": "Heavy Armour",
+              "pointsModifier": 0,
+		"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Cloth Barding (Knights)",
+		"targetProfile": "Knights",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+            ]
+            },
+{
+          "id": "holy_roman_empire_communal_dismounted_knights",
+          "name": "Dismounted Knights",
+          "description": "Dismounted Knights have heavy armour and shield. Superior Fighters. May have double handed weapon (+2). May be Riding Horses (+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Heavy Armour"],
+          "specialRules": ["Close Order","Superior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Double Handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Double Handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Riding Horses",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "holy_roman_empire_communal_dismounted_ministerialen",
+          "name": "Dismounted Ministerialen",
+          "description": "Dismounted Ministerialen have light armour and shield. They may have spear (free). May be Riding Horses (+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Light Armour"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+            {
+              "name": "Riding Horses",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+
+{
+          "id": "holy_roman_empire_communal_dismounted_knights_ministerialen_cf",
+          "name": "Combined Formation Dismounted Knights/Ministerialen",
+          "description": "Dismounted Knights have heavy armour and shield. Superior Fighters. May have double handed weapon (+2). May be Riding Horses (+1). Dismounted Ministerialen have light armour and shield. They may have spear (free), and may exchange shield for light crossbow (free). May be Riding Horses (+1).",
+    "category": "Infantry",      
+	"type": "Infantry",
+          "minBases": 3,
+          "maxBases": 12,
+	  "combinedFormation": 
+		[
+{ "label": "25%", "disableSubProfiles": ["Ministerialen","Knights/Ministerialen (Front Row)"]},		
+{ "label": "50%", "disableSubProfiles": ["Knights/Ministerialen (Front Row)","Knights/Ministerialen (Rear Row)" ]}
+		],
+          "subProfiles": [
+             {
+              "name": "Knights/Ministerialen (Front Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 8,
+	          "pointsPerBase": 26,
+              "minBases": 3,
+	"maxBases": 6,
+          "baseEquipment": ["Heavy Armour","Bow"],
+          "specialRules": ["Close Order"]
+            },
+			  {
+              "name": "Knights",
+		"onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+            	"defence": 4,
+          	"cohesion": 8,
+          	"pointsPerBase": 26,
+              "minBases": 1,
+              "maxBases": 6,
+          "baseEquipment": ["Heavy Armour", "Shield"],
+          "specialRules": ["Close Order"]
+            },
+            {
+              "name": "Ministerialen",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "minBases": 1,
+		"maxBases": 6,
+              "defence": 5,
+              "cohesion": 6,
+              "pointsPerBase": 14,
+		      "compareWithSubProfile": { "name": "Spearmen", "expression": "lessThanOrEqual", "ratio": 1 },
+          "baseEquipment": ["Light Armour","Shield"],
+          "specialRules": ["Close Order"]
+            },
+
+			  {
+              "name": "Knights/Ministerialen (Rear Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+			  "compareWithSubProfile": { "name": "Knights", "expression": "lessThanOrEqual", "ratio": 1 },
+              "defence": 6,
+              "cohesion": 6,
+	          "pointsPerBase": 12,
+              "minBases": 1,
+    	"maxBases": 6,
+          "baseEquipment": ["Shield","Heavy Armour"],
+          "specialRules": ["Close Order"]
+            }
+
+            ],
+	"optionalEquipment": [
+{
+              "name": "Riding Horses",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear (Ministerialen)",
+               "targetProfile": "Ministerialen",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+      {
+              "name": "Double Handed Weapon (Knights)",
+          "targetProfile": "Knights",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Double Handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_communal_militia",
+          "name": "Militia",
+          "description": "Militia have spear and shield. Inferior Fighters. Downgrade to Levies (-2).",
+          "category": "Militia",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 10,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Close Order","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Levies",
+              "pointsModifier": -2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Levies"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_communal_militia_archers",
+          "name": "Militia Archers",
+          "description": "Militia Archers have bows. Inferior Fighters. Open Order. May exchange bows for crossbows (+2). Downgrade to Levies (-2).",
+          "category": "Militia",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 8,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Open Order","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Levies",
+              "pointsModifier": -2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Levies"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Crossbow",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": ["Bow"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_communal_mercenary_spearmen",
+          "name": "Mercenary Spearmen",
+          "description": "Mercenary Spearmen have a spear and shield. They may have light armour (+2) and may exchange spear and shield for halberd (free).",
+          "category": "Mercenaries",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Halberd",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_communal_mercenary_crossbowmen",
+          "name": "Mercenary Crossbowmen",
+          "description": "Mercenary Crossbowmen have a crossbow. Open Order. They may have light armour (+2).",
+          "category": "Mercenaries",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 7,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Crossbow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_communal_mounted_merceary_knights",
+          "name": "Mounted Mercenary Knights",
+          "description": "Mounted Mercenary Knights have heavy armour, lance and shield. Superior Fighters. Shock Cavalry..",
+          "category": "Mercenaries",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 7,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield","Lance","Heavy Armour"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": []
+        }
+        
+      ]
+    },
+
+"holy_roman_empire_feudal": {
+      "armyName": "Holy Roman Empire - Feudal 1138 - 1440 AD",
+  "armyValidation": [ 
+
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 6
+        },
+        {
+          "id": "KnightsAndRetainers",
+          "name": "Knights and Retainers",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 33,
+          "max": 100
+        },
+        {
+          "id": "Militia",
+          "name": "Militia",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        },
+        {
+          "id": "Mercenaries",
+          "name": "Mercenaries",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 33,
+          "max": 100
+        }
+          
+        
+      ],
+      "units": [
+        {
+          "id": "holy_roman_empire_feudal_general",
+          "name": "Feudal General",
+           "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+3",
+          "cohesion": 8,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        
+        {
+          "id": "holy_roman_empire_feudal_captain",
+          "name": "Captain",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        {
+          "id": "holy_roman_empire_feudal_clerical_captain",
+          "name": "Clerical Captain",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+1",
+          "cohesion": "+2",
+          "pointsPerBase": 15,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "holy_roman_empire_feudal_mounted_knights",
+          "name": "Mounted Knights",
+          "description": "Knights have heavy armour or partial plate armour and shield. Superior Fighters. May have spear (+1). May have lance (+5), and cloth barding(+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 8,
+          "pointsPerBase": 23,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Massed Cavalry"],
+           "optionalEquipment": [
+             {
+              "name": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Lance",
+              "pointsModifier": 5,
+				"equipmentAdded": ["Lance"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Shock Cavalry"],
+              "rulesRemoved": ["Massed Cavalry"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour",
+               "disables": "Partial Plate Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour",
+               "disables": "Heavy Armour",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_feudal_mounted_ministerialen",
+          "name": "Mounted Ministerialen",
+          "description": "Mounted Ministerialen have light armour and shield. They may have spear (+1), and may exchange shield for light crossbow (free).",
+          "category": "KnightsAndRetainers",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 6,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield","Light Armour"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Spear",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Light crossbow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Light crossbow"],
+               "equipmentRemoved": ["Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+ 
+{
+          "id": "holy_roman_empire_feudal_mounted_knights_ministerialen_cf",
+          "name": "Combined Formation Mounted Knights/Ministerialen",
+          "description": "Knights have heavy armour or partial plate armour and shield. Superior Fighters. May have spear (+1). May have lance (+5), and cloth barding(+1). Mounted Ministerialen have light armour and shield. They may have spear (+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Cavalry",
+          "minBases": 3,
+          "maxBases": 8,
+          "subProfiles": [
+            {
+              "name": "Knights",
+              "defence": 5,
+              "cohesion": 8,
+              "pointsPerBase": 23,
+              "minBases": 3,
+              "maxBases": 4,
+              "baseEquipment": ["Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Massed Cavalry"]
+            },
+            {
+              "name": "Ministerialen",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 6,
+              "pointsPerBase": 16,
+              "minBases": 2,
+              "maxBases": 6,
+		"minPercentage": 50,
+              "maxPercentage": 67,
+              "baseEquipment": ["Shield","Light Armour"],
+          "specialRules": ["Open Order"]
+            }
+            
+            ],
+"optionalEquipment": [
+          {
+              "name": "Spear (Ministerialen)",
+		"targetProfile": "Ministerialen",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+{
+              "name": "Spear (Knights)",
+		"targetProfile": "Knights",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Lance (Knights)",
+		"targetProfile": "Knights",
+              "pointsModifier": 5,
+		"equipmentAdded": ["Lance"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Shock Cavalry"],
+              "rulesRemoved": ["Massed Cavalry"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Heavy Armour (Knights)",
+		"targetProfile": "Knights",
+               "disables": "Partial Plate Armour (Knights)",
+              "pointsModifier": 0,
+		"equipmentAdded": ["Heavy Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Partial Plate Armour (Knights)",
+		"targetProfile": "Knights (Knights)",
+               "disables": "Heavy Armour",
+              "pointsModifier": 0,
+		"equipmentAdded": ["Partial Plate Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -2,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Cloth Barding (Knights)",
+		"targetProfile": "Knights",
+              "pointsModifier": 1,
+		"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+            ]
+            },
+{
+          "id": "holy_roman_empire_feudal_dismounted_knights",
+          "name": "Dismounted Knights",
+          "description": "Dismounted Knights have heavy armour and shield. Superior Fighters. May have double handed weapon (+2). May be Riding Horses (+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Infantry",
+          "defence": 4,
+          "cohesion": 8,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Heavy Armour"],
+          "specialRules": ["Close Order","Superior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Double Handed Weapon",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Double Handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Riding Horses",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+{
+          "id": "holy_roman_empire_feudal_dismounted_ministerialen",
+          "name": "Dismounted Ministerialen",
+          "description": "Dismounted Ministerialen have light armour and shield. They may have spear (free). May be Riding Horses (+1).",
+          "category": "KnightsAndRetainers",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Light Armour"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+            {
+              "name": "Riding Horses",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+
+{
+          "id": "holy_roman_empire_feudal_dismounted_knights_ministerialen_cf",
+          "name": "Combined Formation Dismounted Knights/Ministerialen",
+          "description": "Dismounted Knights have heavy armour and shield. Superior Fighters. May have double handed weapon (+2). May be Riding Horses (+1). Dismounted Ministerialen have light armour and shield. They may have spear (free), and may exchange shield for light crossbow (free). May be Riding Horses (+1).",
+    "category": "Infantry",      
+	"type": "Infantry",
+          "minBases": 3,
+          "maxBases": 12,
+	  "combinedFormation": 
+		[
+{ "label": "25%", "disableSubProfiles": ["Ministerialen","Knights/Ministerialen (Front Row)"]},		
+{ "label": "50%", "disableSubProfiles": ["Knights/Ministerialen (Front Row)","Knights/Ministerialen (Rear Row)" ]}
+		],
+          "subProfiles": [
+             {
+              "name": "Knights/Ministerialen (Front Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "defence": 4,
+              "cohesion": 8,
+	          "pointsPerBase": 26,
+              "minBases": 3,
+	"maxBases": 6,
+          "baseEquipment": ["Heavy Armour","Bow"],
+          "specialRules": ["Close Order"]
+            },
+			  {
+              "name": "Knights",
+		"onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+            	"defence": 4,
+          	"cohesion": 8,
+          	"pointsPerBase": 26,
+              "minBases": 1,
+              "maxBases": 6,
+          "baseEquipment": ["Heavy Armour", "Shield"],
+          "specialRules": ["Close Order"]
+            },
+            {
+              "name": "Ministerialen",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+              "minBases": 1,
+		"maxBases": 6,
+              "defence": 5,
+              "cohesion": 6,
+              "pointsPerBase": 14,
+		      "compareWithSubProfile": { "name": "Spearmen", "expression": "lessThanOrEqual", "ratio": 1 },
+          "baseEquipment": ["Light Armour","Shield"],
+          "specialRules": ["Close Order"]
+            },
+
+			  {
+              "name": "Knights/Ministerialen (Rear Row)",
+              "onBaseAdded": { "trigger": "oneOrMore", "apply": [ { "type": "specialRule", "name": "Combined Formation", "target": "all" } ] },
+			  "compareWithSubProfile": { "name": "Knights", "expression": "lessThanOrEqual", "ratio": 1 },
+              "defence": 6,
+              "cohesion": 6,
+	          "pointsPerBase": 12,
+              "minBases": 1,
+    	"maxBases": 6,
+          "baseEquipment": ["Shield","Heavy Armour"],
+          "specialRules": ["Close Order"]
+            }
+
+            ],
+	"optionalEquipment": [
+{
+              "name": "Riding Horses",
+              "pointsModifier": 1,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Riding Horses"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Spear (Ministerialen)",
+               "targetProfile": "Ministerialen",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Spear"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+      {
+              "name": "Double Handed Weapon (Knights)",
+          "targetProfile": "Knights",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Double Handed Weapon"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_feudal_militia",
+          "name": "Militia",
+          "description": "Militia have spear and shield. Inferior Fighters. Downgrade to Levies (-2).",
+          "category": "Militia",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 10,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Close Order","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Levies",
+              "pointsModifier": -2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Levies"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_feudal_militia_archers",
+          "name": "Militia Archers",
+          "description": "Militia Archers have bows. Inferior Fighters. Open Order. May exchange bows for crossbows (+2). Downgrade to Levies (-2).",
+          "category": "Militia",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 8,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Open Order","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Levies",
+              "pointsModifier": -2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Levies"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Crossbow",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": ["Bow"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_feudal_mercenary_spearmen",
+          "name": "Mercenary Spearmen",
+          "description": "Mercenary Spearmen have a spear and shield. They may have light armour (+2) and may exchange spear and shield for halberd (free).",
+          "category": "Mercenaries",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Halberd",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_feudal_mercenary_crossbowmen",
+          "name": "Mercenary Crossbowmen",
+          "description": "Mercenary Crossbowmen have a crossbow. Open Order. They may have light armour (+2).",
+          "category": "Mercenaries",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 7,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Crossbow"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "holy_roman_empire_feudal_mounted_merceary_knights",
+          "name": "Mounted Mercenary Knights",
+          "description": "Mounted Mercenary Knights have heavy armour, lance and shield. Superior Fighters. Shock Cavalry..",
+          "category": "Mercenaries",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 7,
+          "pointsPerBase": 26,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Shield","Lance","Heavy Armour"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": []
+        }
+        
+      ]
+    },
+	  
 	  
 
 	  
