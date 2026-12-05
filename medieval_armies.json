@@ -28561,7 +28561,7 @@
            "optionalEquipment": [
              {
               "name": "Skirmishers",
-              "pointsModifier": -12,
+              "pointsModifier": -13,
 		"equipmentAdded": [],
                "equipmentRemoved": [],
               "rulesAdded": ["Skirmishers"],
