@@ -28545,6 +28545,32 @@
         }
            ]
         },
+		  {
+          "id": "medieval_spanish_aragon_almughavars",
+          "name": "Almughavars",
+          "description": "Almughavars have a throwing spear, javelins and shield. Open Order. Evade. May be fielded as Skirmishers at a cost of nine points per base.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 22,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Throwing Spear","Javelins","Shield"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Skirmishers",
+              "pointsModifier": -12,
+		"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }           
+]
+        },
         
         {
         
