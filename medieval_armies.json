@@ -28483,8 +28483,22 @@
           "specialRules": ["Skirmishers","Inferior Fighters"],
            "optionalEquipment": [
              {
+          "id": "medieval_spanish_aragon_almughavars",
+          "name": "Almughavars",
+          "description": "Almughavars have a sling. Inferior Fighters. Skirmishers. May replace sling light crossbow or bow (free), or crossbow (+1). Every third unit may replace sling with handgun (+1)",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 5,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Sling"],
+          "specialRules": ["Skirmishers","Inferior Fighters"],
+           "optionalEquipment": [
+             {
               "name": "Light Crossbow",
-               "disables": ["Bow","Crossbow"],
+               "disables": ["Bow","Crossbow","Handgun"],
               "pointsModifier": 0,
 				"equipmentAdded": ["Light Crossbow"],
                "equipmentRemoved": ["Sling"],
@@ -28495,7 +28509,7 @@
             },
              {
               "name": "Bow",
-               "disables": ["Light Crossbow","Crossbow"],
+               "disables": ["Light Crossbow","Crossbow","Handgun"],
               "pointsModifier": 0,
 				"equipmentAdded": ["Bow"],
                "equipmentRemoved": ["Sling"],
@@ -28506,7 +28520,7 @@
             },
              {
               "name": "Crossbow",
-               "disables": ["Bow","Light Crossbow"],
+               "disables": ["Bow","Light Crossbow","Handgun"],
               "pointsModifier": 1,
 				"equipmentAdded": ["Crossbow"],
                "equipmentRemoved": ["Sling"],
@@ -28514,7 +28528,21 @@
               "rulesRemoved": [],
               "defenceModifier": 0,
               "cohesionModifier": 0
+            },
+{
+              "name": "Handgun",
+               "disables": ["Bow","Light Crossbow","Crossbow"],
+"enabledEvery": 3,
+              "pointsModifier": 1,
+				"equipmentAdded": ["Handgun"],
+               "equipmentRemoved": ["Sling"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
             }
+           ]
+        }
            ]
         },
         
