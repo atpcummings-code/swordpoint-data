@@ -28655,6 +28655,449 @@
       ]
     },
 
+"medieval_spanish_castile": {
+      "armyName": "Medieval Spanish - Castile 1250 - 1492 AD",
+  "armyValidation": [ 
+
+ ],
+	    "categories": [
+        {
+          "id": "Commanders",
+          "name": "Commanders",
+          "constraintType": "count",
+          "min": 0,
+          "max": 5
+        },
+        {
+          "id": "Cavalry",
+          "name": "Cavalry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 50,
+          "max": 100
+        },
+        {
+          "id": "Infantry",
+          "name": "Infantry",
+          "description": "",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50
+        },
+          {
+          "id": "Artillery",
+          "name": "Artillery",
+          "constraintType": "pointsRatio",
+          "pointsThreshold": 500,
+          "countPerThreshold": 1,
+          "rounding": "up"
+        },
+           {
+          "id": "Allies",
+          "name": "Allies",
+         "description": "The army may have allies from the Medieval French or Nasrid Kingdom of Granada.",
+          "constraintType": "percentage",
+          "min": 0,
+          "max": 50,
+          "alliedArmyKeys": [ { "key": "medieval_french"},{"key": "al_andalus_and_granada_nasrid_kingdom_of_granada", "supplement":"dark_age_armies"} ],
+          "maxAlliedArmiesAllowed": 1
+        }
+          
+        
+      ],
+      "units": [
+        {
+          "id": "medieval_spanish_castile_general",
+          "name": "General",
+           "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "General",
+          "maxCountAllowed": 1,
+          "attacks": "+2",
+          "cohesion": 9,
+          "pointsPerBase": 0,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+        
+        {
+          "id": "medieval_spanish_castile_captain",
+          "name": "Captain",
+          "description": "Rides a horse.",
+          "category": "Commanders",
+          "type": "Commander",
+          "attacks": "+2",
+          "cohesion": "+2",
+          "pointsPerBase": 20,
+          "minBases": 0,
+          "maxBases": 1,
+          "specialRules": [],
+          "optionalEquipment": []
+        },
+		  {
+          "id": "medieval_spanish_castile_mounted_knights",
+          "name": "Mounted Knights",
+          "description": "Mounted Knights have partial plate armour, lance and shield. Superior fighters. Shock Cavalry. May have cloth barding or barding (+1). Every third unit may be upgraded to Military Order Knights (+3). Military Order Knights are Stubborn, Veteran and Impetuous.",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 3,
+          "cohesion": 8,
+          "pointsPerBase": 28,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Lance","Partial Plate Armour","Shield"],
+          "specialRules": ["Open Order","Superior Fighters","Shock Cavalry"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Upgrade to Military Order",
+              "pointsModifier": 3,
+               "enabledEvery": 3,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Stubborn","Veteran","Impetuous"],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Cloth Barding",
+               "disables": "Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Cloth Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Barding",
+               "disables": "Cloth Barding",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Barding"],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Close Order"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+{
+          "id": "medieval_spanish_castile_jinetes",
+          "name": "Jinetes",
+          "description": "Jinetes have spear, javelins and shield. Evade. May have light armour (+1). May be fielded as skrmishers at a cost of 18 points per base.",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 20,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Spear","Javelins","Shield"],
+          "specialRules": ["Open Order","Evade"],
+           "optionalEquipment": [
+             
+             {
+              "name": "Light Armour",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Skirmishers",
+              "pointsModifier": -2,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_spanish_castile_hermandades_cavalry",
+          "name": "Hermandades Cavalry",
+          "description": "Hermandades Cavalry have light armour, spear, javelins and shield. Inferior Fighters. Inferior Shooters.",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 4,
+          "cohesion": 6,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Spear","Javelins","Shield","Light Armour"],
+          "specialRules": ["Open Order","Inferior Fighters", "Inferior Shooters"],
+           "optionalEquipment": []
+        },
+{
+          "id": "medieval_spanish_castile_hermandades_skirmishers",
+          "name": "Hermandades Skirmishers",
+          "description": "Hermandades Skirmishers have light armour and light crossbow. Inferior Figters. Inferior Shooters. Skirmishers",
+          "category": "Cavalry",
+          "type": "Cavalry",
+          "defence": 5,
+          "cohesion": 6,
+          "pointsPerBase": 14,
+          "minBases": 3,
+          "maxBases": 8,
+          "baseEquipment": ["Light Armour","Light Crossbow"],
+          "specialRules": ["Inferior Figters", "Inferior Shooters", "Skirmishers"],
+           "optionalEquipment": []
+        },
+
+
+        {
+          "id": "medieval_spanish_castile_mesnadas_spearmen",
+          "name": "Mesnadas Spearmen",
+          "description": "Mesnadas Spearmen have light armour, spear and shield. They may replace spear and shield with halberd (free).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 5,
+          "cohesion": 7,
+          "pointsPerBase": 16,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear","Light Armour"],
+          "specialRules": ["Close Order"],
+           "optionalEquipment": [
+             {
+              "name": "Halberd",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Halberd"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_spanish_castile_mesnadas_archers",
+          "name": "Mesnadas Archers",
+          "description": "Mesnadas Archers have light armour and bow. Open Order. May exchange bow for crossbow (+2). May be fielded as Skimrishers at a cost of eight p[oints per base (bows), or nine points per base (crossbows).",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 7,
+          "pointsPerBase": 12,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Bow","Light Armour"],
+          "specialRules": ["Open Order"],
+           "optionalEquipment": [
+             {
+              "name": "Crossbow",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": ["Bow"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Skirmishers",
+               "disables": "Crossbow",
+               "enableHidden": "Crossbow (Skirmishers)",
+              "pointsModifier": -4,
+				"equipmentAdded": [],
+               "equipmentRemoved": [],
+              "rulesAdded": ["Skirmishers"],
+              "rulesRemoved": ["Open Order"],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Crossbow (Skirmishers)",
+              "pointsModifier": 1,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": ["Bow"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_spanish_castile_hermandades",
+          "name": "Hermandades",
+          "description": "Hermandades have spear and shield. Inferior Fighters. Inferior Shooters. They may have light armour (+2) and may replace spear and shield with crossbow (free). Open ORder. if equipped with Crossbow.",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 6,
+          "cohesion": 6,
+          "pointsPerBase": 10,
+          "minBases": 3,
+          "maxBases": 12,
+          "baseEquipment": ["Shield","Spear"],
+          "specialRules": ["Close Order","Inferior Fighters","Inferior Shooters"],
+           "optionalEquipment": [
+             {
+              "name": "Crossbow",
+              "pointsModifier": 0,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": ["Spear","Shield"],
+              "rulesAdded": ["Open Order"],
+              "rulesRemoved": ["Close Order"],
+              "defenceModifier": 1,
+              "cohesionModifier": 0
+            },
+              {
+              "name": "Light Armour",
+              "pointsModifier": 2,
+				"equipmentAdded": ["Light Armour"],
+               "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": -1,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        {
+          "id": "medieval_spanish_castile_skirmishers",
+          "name": "Skirmishers",
+          "description": "Skirmishers have a sling. Inferior Fighters. Skirmishers. May replace sling light crossbow or bow (free), or crossbow (+1). Every third unit may replace sling with handgun (+1)",
+          "category": "Infantry",
+          "type": "Infantry",
+          "defence": 7,
+          "cohesion": 6,
+          "pointsPerBase": 5,
+          "minBases": 2,
+          "maxBases": 6,
+          "baseEquipment": ["Sling"],
+          "specialRules": ["Skirmishers","Inferior Fighters"],
+           "optionalEquipment": [
+             {
+              "name": "Light Crossbow",
+               "disables": ["Bow","Crossbow"],
+              "pointsModifier": 0,
+				"equipmentAdded": ["Light Crossbow"],
+               "equipmentRemoved": ["Sling"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Bow",
+               "disables": ["Light Crossbow","Crossbow"],
+              "pointsModifier": 0,
+				"equipmentAdded": ["Bow"],
+               "equipmentRemoved": ["Sling"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+             {
+              "name": "Crossbow",
+               "disables": ["Bow","Light Crossbow"],
+              "pointsModifier": 1,
+				"equipmentAdded": ["Crossbow"],
+               "equipmentRemoved": ["Sling"],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+           ]
+        },
+        
+        {
+        
+          "id": "medieval_spanish_castile_cannon",
+          "name": "Cannon",
+          "description": "One gun and three crew. Up to three additional crew may be purchased (+5 each).",
+          "category": "Artillery",           
+          "type": "Artillery",
+          "minBases": 1,
+          "maxBases": 1,
+          "optionalEquipment": [
+            {
+              "name": "1 Extra Crew",
+              "disables": [
+                "2 Extra Crew",
+                "3 Extra Crew"
+              ],
+              "pointsModifier": 5,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "1 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "2 Extra Crew",
+              "disables": [
+                "1 Extra Crew",
+                "3 Extra Crew"
+              ],
+              "pointsModifier": 10,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "2 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            },
+            {
+              "name": "3 Extra Crew",
+              "disables": [
+                "1 Extra Crew",
+                "2 Extra Crew"
+              ],
+              "pointsModifier": 15,
+              "targetProfile": "Crew",
+              "equipmentAdded": [
+                "3 Extra Crew"
+              ],
+              "equipmentRemoved": [],
+              "rulesAdded": [],
+              "rulesRemoved": [],
+              "defenceModifier": 0,
+              "cohesionModifier": 0
+            }
+          ],
+          "subProfiles": [
+            {
+              "name": "Cannon",
+              "stats": {},
+              "pointsPerBase": 40,
+              "specialRules": []
+            },
+            {
+              "name": "Crew",
+              "stats": {
+                "D": 7,
+                "C": 6
+              },
+              "pointsPerBase": 0
+            }
+          ]
+        },
+        
+      ]
+    },
 	  
 
 
